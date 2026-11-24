@@ -217,7 +217,7 @@
     <header>
       <h1>Kebijakan Privasi TokuGo</h1>
       <!-- PERIKSA 3: tanggal berlaku -->
-      <p class="stamp">Berlaku sejak 17 November 2026 &middot; Versi 1.9</p>
+      <p class="stamp">Berlaku sejak 25 November 2026 &middot; Versi 2.0</p>
     </header>
 
     <div class="tldr">
@@ -290,10 +290,12 @@
     cadangan dienkripsi supaya tidak bisa diubah dengan penyunting teks; berkas cadangan JSON lama
     tetap bisa dipulihkan.</p>
     <p><strong>Cadangan Google Drive.</strong> Kalau kamu mengetuk tombol Google Drive di layar
-    Cadangkan Data, progresmu disimpan ke Google Drive-mu sendiri. Sesudah itu TokuGo juga
-    mencadangkannya otomatis sekali sehari selama ada progres baru; saklar Cadangan otomatis di layar
-    yang sama mematikannya. Rinciannya di bagian 5. Tanpa ketukan pertama itu, aplikasi tidak meminta
-    login dan tidak mengunggah apa pun ke Drive.</p>
+    Cadangkan Data, atau masuk Google untuk papan peringkat lalu mengizinkan akses Drive, progresmu
+    disimpan ke Google Drive-mu sendiri. Sesudah itu TokuGo juga mencadangkannya otomatis sekali sehari
+    selama ada progres baru; saklar Cadangan otomatis di layar Cadangkan Data mematikannya. Kalau HP-mu
+    belum punya progres belajar saat kamu masuk, TokuGo mencari cadangan terbaru di Drive akun itu dan
+    menanyakan dulu apakah ingin dipulihkan. Rinciannya di bagian 5. Tanpa salah satu dari kedua
+    langkah itu, aplikasi tidak meminta login dan tidak mengunggah apa pun ke Drive.</p>
     <p><strong>Berkas audio unduhan.</strong> Pengguna Premium bisa menyimpan sebuah deck audio
     sebagai berkas audio (M4A). Berkas itu dibuat di HP-mu sendiri oleh mesin pembaca teks HP,
     lalu disimpan ke lokasi yang <strong>kamu</strong> pilih lewat pemilih berkas Android.
@@ -396,9 +398,11 @@
     <div class="svc">
       <h3>Cadangan Google Drive (pilihan)</h3>
       <p><span class="label">Untuk</span> Menyimpan progres belajarmu ke Google Drive-mu sendiri
-      dan memulihkannya. Dimulai saat kamu mengetuk tombol Google Drive di layar Cadangkan Data;
-      sesudah itu cadangan juga dibuat otomatis sekali sehari kalau ada progres baru, sampai kamu
-      mematikan saklar Cadangan otomatis di layar itu.</p>
+      dan memulihkannya. Dimulai saat kamu mengetuk tombol Google Drive di layar Cadangkan Data, atau
+      saat kamu masuk Google untuk papan peringkat dan mengizinkan akses Drive; sesudah itu cadangan juga
+      dibuat otomatis sekali sehari kalau ada progres baru, sampai kamu mematikan saklar Cadangan
+      otomatis di layar Cadangkan Data. Saat kamu masuk di HP yang belum punya progres, cadangan terbaru
+      dibaca untuk ditawarkan; isinya baru dipulihkan kalau kamu memilih Pulihkan.</p>
       <p><span class="label">Data</span> Berkas cadangan (progres belajarmu) langsung dikirim dari
       HP-mu ke akun Google-mu. Pengembang tidak punya akses ke berkas itu. TokuGo hanya meminta izin
       untuk berkas buatannya sendiri (izin <code>drive.file</code>), jadi tidak bisa melihat isi lain
@@ -417,10 +421,14 @@
       <p><span class="label">Data</span> Firebase Authentication menerima identitas akun Google-mu
       (alamat email dan ID akun) untuk membuat akun papan peringkat; email itu tidak tampil kepada
       pengguna lain. Cloud Firestore (pusat data Google di Jakarta) menyimpan nama panggilan yang kamu
-      pilih, nomor avatar bawaan, XP minggu ini dan XP total, serta waktu kiriman terakhir. Nama
-      panggilan, avatar, dan XP terlihat oleh semua pengguna TokuGo. Kalau kamu melaporkan nama
-      pengguna lain, laporan berisi ID akunmu, ID akun yang dilaporkan, dan nama itu; pengembang
-      membacanya untuk memeriksa nama yang kasar. Kamu bisa keluar kapan saja, dan menghapus akun
+      pilih, nomor avatar bawaan, XP minggu ini dan XP total, serta waktu kiriman terakhir. Kalau kamu
+      sendiri memilih &ldquo;Foto akun Google&rdquo; sebagai avatar, alamat foto profil akun Google-mu juga
+      disimpan; fotonya tetap di server Google dan dimuat dari sana. Foto tidak pernah dipasang
+      otomatis, dan alamatnya terhapus begitu kamu memilih avatar bawaan lagi atau menghapus akun. Nama
+      panggilan, avatar (termasuk foto yang kamu pilih), dan XP terlihat oleh semua pengguna TokuGo.
+      Kalau kamu melaporkan pengguna lain, laporan berisi ID akunmu, ID akun yang dilaporkan, nama itu,
+      dan alamat fotonya kalau ia memakai foto; pengembang membacanya untuk memeriksa nama atau foto
+      yang kasar. Kamu bisa keluar kapan saja, dan menghapus akun
       beserta datanya (bagian 11).</p>
     </div>
 
@@ -626,7 +634,7 @@
   <main lang="en">
     <header>
       <h1>TokuGo Privacy Policy</h1>
-      <p class="stamp">Effective 17 November 2026 &middot; Version 1.9</p>
+      <p class="stamp">Effective 25 November 2026 &middot; Version 2.0</p>
     </header>
 
     <div class="tldr">
@@ -696,10 +704,12 @@
     anywhere; the file is entirely yours. Since 17 November 2026 the backup file is encrypted so it
     cannot be changed in a text editor; older JSON backups can still be restored.</p>
     <p><strong>Google Drive backup.</strong> If you tap a Google Drive button on the Back up data
-    screen, your progress is saved to your own Google Drive. After that, TokuGo also backs it up
-    automatically once a day whenever there is new progress; the Automatic backup switch on the same
-    screen turns this off. Details are in section 5. Without that first tap, the app does not ask you
-    to sign in and uploads nothing to Drive.</p>
+    screen, or sign in with Google for the leaderboard and allow Drive access, your progress is saved
+    to your own Google Drive. After that, TokuGo also backs it up automatically once a day whenever
+    there is new progress; the Automatic backup switch on the Back up data screen turns this off. If
+    your phone has no study progress yet when you sign in, TokuGo looks for the latest backup in that
+    account's Drive and asks you first whether to restore it. Details are in section 5. Without one of
+    those two steps, the app does not ask you to sign in and uploads nothing to Drive.</p>
     <p><strong>Downloaded audio files.</strong> Premium users can save an audio deck as an audio
     file (M4A). The file is created on your own phone by the phone's text-to-speech engine, then
     written to a location <strong>you</strong> choose through the Android file picker. The app
@@ -801,9 +811,11 @@
     <div class="svc">
       <h3>Google Drive backup (optional)</h3>
       <p><span class="label">Purpose</span> Saving your study progress to your own Google Drive
-      and restoring it. It starts when you tap a Google Drive button on the Back up data screen;
-      after that a backup is also made automatically once a day when there is new progress, until
-      you turn off the Automatic backup switch on that screen.</p>
+      and restoring it. It starts when you tap a Google Drive button on the Back up data screen, or
+      when you sign in with Google for the leaderboard and allow Drive access; after that a backup is
+      also made automatically once a day when there is new progress, until you turn off the Automatic
+      backup switch on the Back up data screen. When you sign in on a phone with no progress yet, the
+      latest backup is read so it can be offered; it is restored only if you choose Restore.</p>
       <p><span class="label">Data</span> The backup file (your study progress) goes directly from
       your phone to your Google account. The developer has no access to it. TokuGo requests only
       permission for files it creates itself (the <code>drive.file</code> scope), so it cannot see
@@ -823,9 +835,13 @@
       identity (email address and account ID) to create your leaderboard account; the email is not
       shown to other users. Cloud Firestore (a Google data centre in Jakarta) stores the nickname you
       choose, a built-in avatar number, your XP this week and in total, and the time of the last
-      update. Your nickname, avatar and XP are visible to all TokuGo users. If you report another
-      user's name, the report contains your account ID, the reported account ID and that name; the
-      developer reads it to check for offensive names. You can sign out at any time, and delete the
+      update. If you yourself choose &ldquo;Google account photo&rdquo; as your avatar, the address of your
+      Google account profile photo is stored too; the photo itself stays on Google's servers and is
+      loaded from there. The photo is never set automatically, and its address is removed as soon as you
+      pick a built-in avatar again or delete the account. Your nickname, avatar (including a photo you
+      chose) and XP are visible to all TokuGo users. If you report another user, the report contains
+      your account ID, the reported account ID, that name, and their photo address if they use a photo;
+      the developer reads it to check for offensive names or photos. You can sign out at any time, and delete the
       account with its data (section 11).</p>
     </div>
 
