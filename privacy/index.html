@@ -210,8 +210,8 @@
       processed by the speech recognition service on your phone (section 5) &mdash; TokuGo itself
       does not record or store it; if you choose Google Drive backup, your progress goes to your
       own Google Drive, not to the developer; if you join the leaderboard, you sign in with
-      Google and your nickname, avatar and XP are stored in Google Firebase and are visible to
-      other TokuGo users; and if you use the AI features (Toku-sensei, AI speaking practice, sentence
+      Google and your nickname, avatar, XP, an optional short bio you write and a few profile numbers are stored
+      in Google Firebase and are visible to other TokuGo users; and if you use the AI features (Toku-sensei, AI speaking practice, sentence
       check, Ask AI, stories from your words), what you write and part of your study data are sent to
       Google's Gemini models to be answered; if you turn on Web in Toku-sensei, the model may also search Google
       Search (section 5). You can delete your account at any time
@@ -237,8 +237,8 @@
       <li>No voice recordings. The microphone is used only by speaking practice, AI speaking practice and
       the Toku-sensei chat, only after you allow it, and the app does not record or store your voice (see sections 5 and 6).</li>
       <li>Study records &mdash; the words you learn, your quiz scores, your exam results &mdash; are not
-      sent to the developer unless you use the AI features. The leaderboard receives only XP totals, not
-      your words or answers. What is sent when you use an AI feature is listed item by item in section 5.</li>
+      sent to the developer unless you use the AI features. The leaderboard receives only XP totals and a
+      few profile numbers (listed in section 5), not your words or answers. What is sent when you use an AI feature is listed item by item in section 5.</li>
       <li>We do not train AI models on your data.</li>
       <li>We do not sell personal data to anyone.</li>
     </ul>
@@ -421,13 +421,16 @@
       identity (email address and account ID) to create your leaderboard account; the email is not
       shown to other users. Cloud Firestore (a Google data centre in Jakarta) stores the nickname you
       choose, a built-in avatar number, your XP this week and in total, and the time of the last
-      update. If you yourself choose &ldquo;Google account photo&rdquo; as your avatar, the address of your
+      update. It also stores the profile shown when someone taps your name: your level is worked out from your total
+      XP, plus your current streak, the number of words and kanji you have mastered, the number of achievements and
+      the five most recent ones, the JLPT level you are studying, the month you started, and a short bio (at most 80
+      characters) only if you write one yourself. If you yourself choose &ldquo;Google account photo&rdquo; as your avatar, the address of your
       Google account profile photo is stored too; the photo itself stays on Google's servers and is
       loaded from there. The photo is never set automatically, and its address is removed as soon as you
       pick a built-in avatar again or delete the account. Your nickname, avatar (including a photo you
-      chose) and XP are visible to all TokuGo users. If you report another user, the report contains
-      your account ID, the reported account ID, that name, and their photo address if they use a photo;
-      the developer reads it to check for offensive names or photos. You can sign out at any time, and delete the
+      chose), XP, bio and profile numbers are visible to all TokuGo users. If you report another user, the report
+      contains your account ID, the reported account ID, that name, and their photo address and bio if they have them;
+      the developer reads it to check for offensive names, photos or bios. You can sign out at any time, and delete the
       account with its data (section 11).</p>
     </div>
 
@@ -562,7 +565,7 @@
     service. Crash reports and analytics data are kept for a limited period, then deleted or
     retained only in aggregate form. Backups in your Google Drive stay there until you delete
     them.</p>
-    <p><strong>Leaderboard:</strong> the account and its data (nickname, avatar, XP) are kept until
+    <p><strong>Leaderboard:</strong> the account and its data (nickname, avatar, XP, bio, profile numbers) are kept until
     you delete the account. Name reports are kept until they have been reviewed, then deleted.</p>
     <p><strong>AI features:</strong> monitoring records of requests and replies are generally kept for at most 30 days.</p>
     <p><strong>AI credits:</strong> the account ID and the number of credits used are kept after the account is deleted, so
@@ -642,7 +645,7 @@
     your nickname. We delete it within <strong>30 days</strong> and reply to your email. The same
     instructions are at <a href="https://tokugo.my.id/hapus-akun/?lang=en">tokugo.my.id/hapus-akun</a>.</p>
     <p>What is deleted: the Firebase Authentication account (email address and account ID), your
-    nickname, avatar, leaderboard XP, and any name reports you sent. XP on your phone and your Google Drive backups are not deleted.
+    nickname, avatar, bio, leaderboard XP and profile numbers, and any name reports you sent. XP on your phone and your Google Drive backups are not deleted.
     What is kept: the account ID with the number of AI credits used, and purchase history at Google Play and RevenueCat
     (section 9). Premium you have bought stays yours through your Google Play account.</p>
 
@@ -705,8 +708,9 @@
       Latihan Ucap, suaramu diproses layanan pengenal suara di HP-mu (bagian 5) &mdash; TokuGo
       sendiri tidak merekam atau menyimpannya; kalau kamu memilih cadangan Google Drive, progresmu
       masuk ke Google Drive-mu sendiri, bukan ke pengembang; kalau kamu ikut papan peringkat,
-      kamu masuk dengan akun Google lalu nama panggilan, avatar, dan jumlah XP-mu disimpan di
-      Google Firebase dan terlihat oleh pengguna TokuGo lain; dan kalau kamu memakai fitur AI
+      kamu masuk dengan akun Google lalu nama panggilan, avatar, jumlah XP-mu, bio singkat yang kamu tulis
+      sendiri (kalau ada), dan beberapa angka profil disimpan di Google Firebase dan terlihat oleh pengguna
+      TokuGo lain; dan kalau kamu memakai fitur AI
       (Toku-sensei, Latihan bicara, Periksa kalimatku, Tanya AI, Cerita dari kataku), tulisanmu dan
       sebagian data belajarmu dikirim ke model Gemini milik Google untuk dijawab; kalau kamu menyalakan Web di
       Toku-sensei, model juga bisa mencari di Google Penelusuran (bagian 5). Akunmu
@@ -732,7 +736,8 @@
       Toku-sensei, baru setelah kamu mengizinkannya, dan suaramu tidak direkam atau disimpan aplikasi (lihat bagian 5
       dan 6).</li>
       <li>Catatan belajar &mdash; kata yang kamu pelajari, nilai kuis, hasil ujian &mdash; tidak dikirim
-      ke pengembang selama kamu tidak memakai fitur AI. Papan peringkat hanya menerima jumlah XP, bukan
+      ke pengembang selama kamu tidak memakai fitur AI. Papan peringkat hanya menerima jumlah XP dan beberapa
+      angka profil (rinciannya di bagian 5), bukan
       kata atau jawabanmu. Yang dikirim saat kamu memakai fitur AI disebut satu per satu di bagian 5.</li>
       <li>Kami tidak melatih model AI dengan datamu.</li>
       <li>Kami tidak menjual data pribadi kepada siapa pun.</li>
@@ -916,14 +921,17 @@
       <p><span class="label">Data</span> Firebase Authentication menerima identitas akun Google-mu
       (alamat email dan ID akun) untuk membuat akun papan peringkat; email itu tidak tampil kepada
       pengguna lain. Cloud Firestore (pusat data Google di Jakarta) menyimpan nama panggilan yang kamu
-      pilih, nomor avatar bawaan, XP minggu ini dan XP total, serta waktu kiriman terakhir. Kalau kamu
-      sendiri memilih &ldquo;Foto akun Google&rdquo; sebagai avatar, alamat foto profil akun Google-mu juga
+      pilih, nomor avatar bawaan, XP minggu ini dan XP total, serta waktu kiriman terakhir. Ia juga menyimpan
+      profil yang tampil saat orang mengetuk namamu: level dihitung dari XP total, ditambah streak saat ini,
+      jumlah kata dan kanji yang kamu kuasai, jumlah pencapaian dan lima yang terbaru, level JLPT yang sedang
+      kamu pelajari, bulan mulai belajar, dan bio singkat (paling banyak 80 huruf) hanya kalau kamu sendiri
+      menulisnya. Kalau kamu sendiri memilih &ldquo;Foto akun Google&rdquo; sebagai avatar, alamat foto profil akun Google-mu juga
       disimpan; fotonya tetap di server Google dan dimuat dari sana. Foto tidak pernah dipasang
       otomatis, dan alamatnya terhapus begitu kamu memilih avatar bawaan lagi atau menghapus akun. Nama
-      panggilan, avatar (termasuk foto yang kamu pilih), dan XP terlihat oleh semua pengguna TokuGo.
-      Kalau kamu melaporkan pengguna lain, laporan berisi ID akunmu, ID akun yang dilaporkan, nama itu,
-      dan alamat fotonya kalau ia memakai foto; pengembang membacanya untuk memeriksa nama atau foto
-      yang kasar. Kamu bisa keluar kapan saja, dan menghapus akun
+      panggilan, avatar (termasuk foto yang kamu pilih), XP, bio, dan angka profil terlihat oleh semua
+      pengguna TokuGo. Kalau kamu melaporkan pengguna lain, laporan berisi ID akunmu, ID akun yang
+      dilaporkan, nama itu, serta alamat foto dan bionya kalau ada; pengembang membacanya untuk memeriksa
+      nama, foto, atau bio yang kasar. Kamu bisa keluar kapan saja, dan menghapus akun
       beserta datanya (bagian 11).</p>
     </div>
 
@@ -1060,7 +1068,7 @@
     layanan. Laporan kerusakan dan data analitik disimpan dalam jangka terbatas, lalu dihapus
     atau disimpan hanya dalam bentuk agregat. Cadangan di Google Drive-mu tetap di sana sampai
     kamu menghapusnya.</p>
-    <p><strong>Papan peringkat:</strong> akun dan datanya (nama panggilan, avatar, XP) disimpan
+    <p><strong>Papan peringkat:</strong> akun dan datanya (nama panggilan, avatar, XP, bio, angka profil) disimpan
     sampai kamu menghapus akun. Laporan nama disimpan sampai selesai diperiksa, lalu dihapus.</p>
     <p><strong>Fitur AI:</strong> catatan pemantauan permintaan dan jawaban umumnya paling lama 30 hari.</p>
     <p><strong>Kredit AI:</strong> ID akun dan jumlah kredit terpakai tetap disimpan sesudah akun dihapus, supaya kredit
@@ -1136,8 +1144,8 @@
     kamu pakai untuk akun TokuGo, dengan subjek <strong>Hapus akun TokuGo</strong>, dan sebutkan
     nama panggilanmu. Kami menghapusnya paling lambat <strong>30 hari</strong> dan membalas emailmu.
     Petunjuk yang sama ada di <a href="https://tokugo.my.id/hapus-akun/">tokugo.my.id/hapus-akun</a>.</p>
-    <p>Yang dihapus: akun Firebase Authentication (alamat email dan ID akun), nama panggilan, avatar,
-    XP di papan, dan laporan nama yang pernah kamu kirim. XP di HP-mu dan cadangan Google Drive-mu tidak ikut terhapus.
+    <p>Yang dihapus: akun Firebase Authentication (alamat email dan ID akun), nama panggilan, avatar, bio,
+    XP dan angka profil di papan, dan laporan nama yang pernah kamu kirim. XP di HP-mu dan cadangan Google Drive-mu tidak ikut terhapus.
     Yang tetap disimpan: ID akun dengan jumlah Kredit AI terpakai, dan riwayat pembelian di Google Play dan RevenueCat
     (bagian 9). Premium yang sudah kamu beli tetap milikmu lewat akun Google Play-mu.</p>
 
