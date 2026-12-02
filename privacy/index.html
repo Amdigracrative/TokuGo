@@ -198,7 +198,7 @@
   <main lang="en">
     <header>
       <h1>TokuGo Privacy Policy</h1>
-      <p class="stamp">Effective 2 December 2026 &middot; Version 3.0 &middot; Developer: Amdigra Creative Dev</p>
+      <p class="stamp">Effective 2 December 2026 &middot; Version 3.1 &middot; Developer: Amdigra Creative Dev</p>
     </header>
 
     <div class="tldr">
@@ -213,7 +213,8 @@
       Google and your nickname, avatar and XP are stored in Google Firebase and are visible to
       other TokuGo users; and if you use the AI features (Toku-sensei, AI speaking practice, sentence
       check, Ask AI, stories from your words), what you write and part of your study data are sent to
-      Google's Gemini models to be answered (section 5). You can delete your account at any time
+      Google's Gemini models to be answered; if you turn on Web in Toku-sensei, the model may also search Google
+      Search (section 5). You can delete your account at any time
       (section 11). We do
       not sell your personal data.</p>
     </div>
@@ -267,8 +268,12 @@
       <li>If you join the leaderboard: a copy of your nickname, avatar number and Google account
       email address to show in the side menu, and the time XP was last sent.</li>
       <li>If you use the AI features: at most the last 20 stories from your words, and at most 200
-      AI credit records (which feature, when, how many credits). Toku-sensei conversations are not kept on
-      the phone after the chat is closed.</li>
+      AI credit records (which feature, when, how many credits).</li>
+      <li>If you use Toku-sensei: your chat history (at most the 50 latest chats, with their messages, sources
+      and search suggestions) and Memory, short notes about you that Toku-sensei saves from the chat (at most 30,
+      such as your goal or exam date). Delete a chat in History; view, delete or switch off Memory from the
+      Toku-sensei menu. Your Toku-sensei settings (intelligence level, style, Memory on or off) are kept as
+      well.</li>
       <li>Temporary copies of articles in Japanese Reading.</li>
     </ul>
 
@@ -396,7 +401,8 @@
       also made automatically once a day when there is new progress, until you turn off the Automatic
       backup switch on the Back up data screen. When you sign in on a phone with no progress yet, the
       latest backup is read so it can be offered; it is restored only if you choose Restore.</p>
-      <p><span class="label">Data</span> The backup file (your study progress) goes directly from
+      <p><span class="label">Data</span> The backup file (your study progress, including Toku-sensei chat history
+      and Memory) goes directly from
       your phone to your Google account. The developer has no access to it. TokuGo requests only
       permission for files it creates itself (the <code>drive.file</code> scope), so it cannot see
       anything else in your Drive. Your Google email address is shown on the Back up data screen
@@ -432,10 +438,16 @@
       an AI model.</p>
       <p><span class="label">Data</span> Sent to Google's Gemini models each time you use a feature:</p>
       <ul>
-        <li><strong>Toku-sensei:</strong> your message and the last few messages of that chat; a study summary
+        <li><strong>Toku-sensei:</strong> your message and the last 12 messages of that chat; the notes in Memory
+        (only while Memory is on); a study summary
         (nickname, Premium status, level, XP, streak, target, number of words, kanji, kana and lessons mastered,
         number due, last study day); and, only when needed for an answer, the words you often forget, deck progress,
         practice exam results, grammar progress, or your review schedule.</li>
+        <li><strong>Toku-sensei with Web on:</strong> only when you turn on Web for a message, the Gemini model may
+        run Google Search with search terms it writes from your message (for example to find exam dates or job
+        listings); those searches are handled by Google under the Gemini API terms. In that message the model does not
+        read your study details (forgotten words, scores, decks). The sources and the Google
+        search suggestions shown under the answer come from Google; tapping one opens it in your browser.</li>
         <li><strong>AI speaking practice:</strong> the conversation you chose and the recognized text of what you said
         (or what you typed). Your voice recording is not sent.</li>
         <li><strong>Sentence check:</strong> the sentence you wrote and the pattern being practised.</li>
@@ -594,6 +606,7 @@
       progress;</li>
       <li>daily statistics, quiz sessions, practice exam sessions and your answers, bookmarks,
       study goals, audio decks, and item reports;</li>
+      <li>Toku-sensei chat history, Memory and settings, stories from your words, and AI credit records;</li>
       <li>settings: language, theme, reminder time, furigana display, last opened category;</li>
       <li>the local copy of your Premium status, ad counters, rating-prompt counters, and the time
       an update was last offered;</li>
@@ -679,7 +692,7 @@
   <main lang="id">
     <header>
       <h1>Kebijakan Privasi TokuGo</h1>
-      <p class="stamp">Berlaku sejak 2 Desember 2026 &middot; Versi 3.0 &middot; Pengembang: Amdigra Creative Dev</p>
+      <p class="stamp">Berlaku sejak 2 Desember 2026 &middot; Versi 3.1 &middot; Pengembang: Amdigra Creative Dev</p>
     </header>
 
     <div class="tldr">
@@ -695,7 +708,8 @@
       kamu masuk dengan akun Google lalu nama panggilan, avatar, dan jumlah XP-mu disimpan di
       Google Firebase dan terlihat oleh pengguna TokuGo lain; dan kalau kamu memakai fitur AI
       (Toku-sensei, Latihan bicara, Periksa kalimatku, Tanya AI, Cerita dari kataku), tulisanmu dan
-      sebagian data belajarmu dikirim ke model Gemini milik Google untuk dijawab (bagian 5). Akunmu
+      sebagian data belajarmu dikirim ke model Gemini milik Google untuk dijawab; kalau kamu menyalakan Web di
+      Toku-sensei, model juga bisa mencari di Google Penelusuran (bagian 5). Akunmu
       bisa kamu hapus kapan saja (bagian 11). Kami tidak menjual data pribadimu.</p>
     </div>
 
@@ -748,8 +762,12 @@
       <li>Kalau kamu ikut papan peringkat: salinan nama panggilan, nomor avatar, dan alamat email
       akun Google-mu untuk ditampilkan di menu samping, serta waktu kiriman XP terakhir.</li>
       <li>Kalau kamu memakai fitur AI: paling banyak 20 cerita terakhir dari Cerita dari kataku, dan paling
-      banyak 200 catatan pemakaian Kredit AI (fitur apa, kapan, berapa kredit). Isi obrolan Toku-sensei
-      tidak disimpan di HP sesudah obrolannya ditutup.</li>
+      banyak 200 catatan pemakaian Kredit AI (fitur apa, kapan, berapa kredit).</li>
+      <li>Kalau kamu memakai Toku-sensei: riwayat obrolan (paling banyak 50 obrolan terbaru, dengan pesan, sumber,
+      dan saran penelusurannya) dan Ingatan, catatan singkat tentang dirimu yang disimpan Toku-sensei dari
+      obrolan (paling banyak 30, misalnya targetmu atau tanggal ujianmu). Hapus obrolan di Riwayat; lihat, hapus,
+      atau matikan Ingatan dari menu Toku-sensei. Pengaturan Toku-sensei (tingkat kecerdasan, gaya, Ingatan
+      hidup atau mati) juga disimpan.</li>
       <li>Salinan sementara bacaan dari Bacaan Jepang.</li>
     </ul>
 
@@ -879,7 +897,8 @@
       dibuat otomatis sekali sehari kalau ada progres baru, sampai kamu mematikan saklar Cadangan
       otomatis di layar Cadangkan Data. Saat kamu masuk di HP yang belum punya progres, cadangan terbaru
       dibaca untuk ditawarkan; isinya baru dipulihkan kalau kamu memilih Pulihkan.</p>
-      <p><span class="label">Data</span> Berkas cadangan (progres belajarmu) langsung dikirim dari
+      <p><span class="label">Data</span> Berkas cadangan (progres belajarmu, termasuk riwayat obrolan dan Ingatan
+      Toku-sensei) langsung dikirim dari
       HP-mu ke akun Google-mu. Pengembang tidak punya akses ke berkas itu. TokuGo hanya meminta izin
       untuk berkas buatannya sendiri (izin <code>drive.file</code>), jadi tidak bisa melihat isi lain
       di Drive-mu. Alamat email Google-mu ditampilkan di layar Cadangkan Data dan disimpan di HP-mu.
@@ -915,10 +934,17 @@
       yang dikirim ke model AI.</p>
       <p><span class="label">Data</span> Yang dikirim ke model Gemini milik Google tiap kali kamu memakainya:</p>
       <ul>
-        <li><strong>Toku-sensei:</strong> pesanmu dan beberapa pesan terakhir obrolan itu; ringkasan belajar (nama
+        <li><strong>Toku-sensei:</strong> pesanmu dan 12 pesan terakhir obrolan itu; catatan Ingatan (hanya selama
+        Ingatan menyala); ringkasan belajar (nama
         panggilan, status Premium, level, XP, rentetan hari, target, jumlah kata, kanji, kana, dan pelajaran yang
         sudah dikuasai, jumlah jatuh tempo, hari belajar terakhir); dan, hanya kalau diperlukan untuk menjawab, kata
         yang sering kamu lupa, kemajuan deck, hasil latihan ujian, kemajuan tata bahasa, atau jadwal ulangan.</li>
+        <li><strong>Toku-sensei dengan Web menyala:</strong> hanya kalau kamu menyalakan Web untuk sebuah pesan, model
+        Gemini bisa menjalankan Google Penelusuran dengan kata kunci yang disusunnya dari pesanmu (misalnya mencari
+        jadwal ujian atau lowongan kerja); penelusuran itu ditangani Google menurut ketentuan Gemini API. Pada pesan itu
+        model tidak membaca rincian belajarmu (kata yang sering lupa, nilai, deck).
+        Sumber dan saran penelusuran Google yang tampil di bawah jawaban berasal dari Google; mengetuknya membuka
+        peramban.</li>
         <li><strong>Latihan bicara:</strong> percakapan yang kamu pilih dan tulisan hasil pengenalan ucapanmu (atau
         yang kamu ketik). Rekaman suaramu tidak dikirim.</li>
         <li><strong>Periksa kalimatku:</strong> kalimat yang kamu tulis dan pola yang dilatih.</li>
@@ -1076,6 +1102,7 @@
       bahasa;</li>
       <li>statistik harian, sesi kuis, sesi latihan ujian beserta jawabannya, tanda (bookmark),
       target belajar, deck audio, dan laporan item;</li>
+      <li>riwayat obrolan, Ingatan, dan pengaturan Toku-sensei, Cerita dari kataku, dan catatan Kredit AI;</li>
       <li>pengaturan: bahasa, tema, jam pengingat, tampilan furigana, kategori terakhir dibuka;</li>
       <li>salinan lokal status Premium, penghitung iklan, penghitung ajakan menilai aplikasi, dan waktu
       tawaran pembaruan terakhir;</li>
