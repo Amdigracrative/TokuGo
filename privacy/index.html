@@ -198,21 +198,23 @@
   <main lang="en">
     <header>
       <h1>TokuGo Privacy Policy</h1>
-      <p class="stamp">Effective 2 December 2026 &middot; Version 3.1 &middot; Developer: Amdigra Creative Dev</p>
+      <p class="stamp">Effective 26 December 2026 &middot; Version 3.5 &middot; Developer: Amdigra Creative Dev</p>
     </header>
 
     <div class="tldr">
       <p><strong>In short.</strong> TokuGo works fully without an account and never asks for your
-      phone number. Your study records stay on your own phone and are not sent to the developer, except as described here.
+      phone number. Your study records are kept on your own phone; a copy
+      goes to the TokuGo server only if you sign in and let TokuGo save it to your account.
       The only things that leave your phone without you asking are technical data belonging to the
       services we use to show ads, measure app usage and the results of TokuGo's own ads, handle
-      purchases, and receive crash reports. Four exceptions you choose yourself: if you use speaking practice, your voice is
+      purchases, and receive crash reports. Five exceptions you choose yourself: if you save your progress to your TokuGo account, a copy of your
+      study progress is stored in Google Firebase, where the developer can technically read it (section 5); if you use speaking practice, your voice is
       processed by the speech recognition service on your phone (section 5) &mdash; TokuGo itself
       does not record or store it; if you choose Google Drive backup, your progress goes to your
       own Google Drive, not to the developer; if you join the leaderboard, you sign in with
       Google and your nickname, avatar, XP, an optional short bio you write and a few profile numbers are stored
       in Google Firebase and are visible to other TokuGo users; and if you use the AI features (Toku-sensei, AI speaking practice, sentence
-      check, Ask AI, stories from your words), what you write and part of your study data are sent to
+      check, Ask AI, stories from your words, &quot;Why was it wrong?&quot;), what you write and part of your study data are sent to
       Google's Gemini models to be answered; if you turn on Web in Toku-sensei, the model may also search Google
       Search (section 5). You can delete your account at any time
       (section 11). We do
@@ -222,30 +224,31 @@
     <h2>1. About this policy</h2>
     <p>This policy explains what data the <strong>TokuGo</strong> Android app (package name
     <code>com.tokugo.app</code>), available on Google Play, handles and what happens to it. Some
-    features described here (the AI features and AI credits, RevenueCat, Japanese Reading) exist only in
-    versions after 2.3; older versions do not send the data for those features.</p>
+    features described here exist only in newer versions: the AI features and AI credits, RevenueCat and Japanese Reading in
+    versions after 2.3, and saving progress to your TokuGo account in versions after 3.1. Older versions do not send the data for those features.</p>
     <p>The app is published by <strong>Amdigra Creative Dev</strong>, the developer of TokuGo on Google Play
     (listed there as &ldquo;TokuGo Learn Japanese JLPT JFT&rdquo;). Contact details are in section 15.</p>
 
     <h2>2. What we do not do</h2>
     <ul>
       <li>No account is required and we never ask for a phone number. The app works fully
-      without signing in. A Google sign-in appears only if you choose Google Drive backup, join
-      the leaderboard, or use the AI features (section 5).</li>
+      without signing in. A Google sign-in appears only if you choose to save your progress to an account, use
+      Google Drive backup, join the leaderboard, or use the AI features (section 5).</li>
       <li>No access to contacts, camera, photo gallery, SMS or GPS location. The app does not
       request those permissions at all.</li>
       <li>No voice recordings. The microphone is used only by speaking practice, AI speaking practice and
       the Toku-sensei chat, only after you allow it, and the app does not record or store your voice (see sections 5 and 6).</li>
       <li>Study records &mdash; the words you learn, your quiz scores, your exam results &mdash; are not
-      sent to the developer unless you use the AI features. The leaderboard receives only XP totals and a
+      sent to the developer unless you save your progress to your TokuGo account or use the AI features. The leaderboard receives only XP totals and a
       few profile numbers (listed in section 5), not your words or answers. What is sent when you use an AI feature is listed item by item in section 5.</li>
       <li>We do not train AI models on your data.</li>
       <li>We do not sell personal data to anyone.</li>
     </ul>
 
-    <h2>3. Data kept only on your phone</h2>
+    <h2>3. Data kept on your phone</h2>
     <p>Everything below lives in the app's private storage on your phone, cannot be read by
-    other apps, and <strong>is deleted entirely when you uninstall TokuGo</strong>:</p>
+    other apps, and <strong>is deleted entirely when you uninstall TokuGo</strong>. If you save your progress to
+    your TokuGo account, the study data in this list is also copied to the server; section 5 says exactly what is and is not copied.</p>
     <ul>
       <li>Study progress: vocabulary and kanji flashcards, the history of every card rating, the
       next review schedule, and the mastery stage of each word.</li>
@@ -268,7 +271,9 @@
       <li>If you join the leaderboard: a copy of your nickname, avatar number and Google account
       email address to show in the side menu, and the time XP was last sent.</li>
       <li>If you use the AI features: at most the last 20 stories from your words, and at most 200
-      AI credit records (which feature, when, how many credits).</li>
+      AI credit records (which feature, when, how many credits). Also your statement that you are 18 or older, and,
+      if the AI service refuses your region, a note of that refusal (used for at most 24 hours); these two stay on this
+      phone and are not included in Android backups.</li>
       <li>If you use Toku-sensei: your chat history (at most the 50 latest chats, with their messages, sources
       and search suggestions) and Memory, short notes about you that Toku-sensei saves from the chat (at most 30,
       such as your goal or exam date). Delete a chat in History; view, delete or switch off Memory from the
@@ -283,13 +288,16 @@
     <strong>you</strong> choose yourself through the Android file picker. The app never uploads it
     anywhere; the file is entirely yours. Since 17 November 2026 the backup file is encrypted so it
     cannot be changed in a text editor; older JSON backups can still be restored.</p>
-    <p><strong>Google Drive backup.</strong> If you tap a Google Drive button on the Back up data
-    screen, or sign in with Google for the leaderboard and allow Drive access, your progress is saved
-    to your own Google Drive. After that, TokuGo also backs it up automatically once a day whenever
-    there is new progress; the Automatic backup switch on the Back up data screen turns this off. If
-    your phone has no study progress yet when you sign in, TokuGo looks for the latest backup in that
-    account's Drive and asks you first whether to restore it. Details are in section 5. Without one of
-    those two steps, the app does not ask you to sign in and uploads nothing to Drive.</p>
+    <p><strong>Your TokuGo account.</strong> If you sign in with Google and let TokuGo save your progress, a copy is kept in
+    your account on the TokuGo server (Google Firebase) and updated after you study, so that you can continue on a new phone.
+    If you were already signed in before this feature existed, nothing is sent until you tap &ldquo;Save my progress&rdquo;. The
+    Auto-save switch on the Back up data screen stops it at any time. Details are in section 5.</p>
+    <p><strong>Google Drive backup.</strong> This is optional and off unless you turn it on. If you turn it on, or tap a Google
+    Drive button on the Back up data screen, your progress is saved to your own Google Drive. After that, TokuGo also backs it up automatically once a day whenever
+    there is new progress; the switch on the Back up data screen turns this off. If your
+    phone has no study progress and your TokuGo account has none either, you can choose &ldquo;Look in Google Drive&rdquo;, and
+    TokuGo asks before restoring anything. If you connected Drive in an earlier version, it stays on until you turn it off. Details are in section 5. If you never
+    turn it on, the app does not ask for Drive access and uploads nothing to Drive.</p>
     <p><strong>Downloaded audio files.</strong> Premium users can save an audio deck as an audio
     file (M4A). The file is created on your own phone by the phone's text-to-speech engine, then
     written to a location <strong>you</strong> choose through the Android file picker. The app
@@ -335,20 +343,21 @@
       through Google Play (the product and its price, without your card or payment details),
       device model, Android version, language, and approximate country derived from the IP
       address. In addition, the app
-      sends six events of its own that contain only kinds and counts: a study session finished
+      sends seven events of its own that contain only kinds and counts: a study session finished
       (vocabulary, kanji or a kana quiz, and how many cards or questions), a mini quiz finished (the quiz type and how
       many questions), the Premium screen opened (from which button),
       the Google Play payment sheet opened (the chosen plan only, without its price), the result
-      of a Premium purchase (succeeded, cancelled or failed, with no payment data), and
-      a practice exam finished (the exam type only). The words you study, your answers, quiz
-      scores, exam scores and results are never included.</p>
+      of a Premium purchase (succeeded, cancelled or failed, with no payment data),
+      a practice exam finished (the exam type only), and a game finished (which game, its mode or stage, and how many
+      questions). The words you study, your answers, quiz
+      scores, game scores, exam scores and results are never included.</p>
     </div>
 
     <div class="svc">
       <h3>Firebase Crashlytics</h3>
       <p><span class="label">Purpose</span> Receiving reports when the app crashes, or when an
-      operation fails midway (such as backing up data or processing a purchase), so it can be
-      fixed.</p>
+      operation fails midway (such as backing up data, processing a purchase, or an AI request), so it
+      can be fixed. What you write in the AI features is never part of these reports.</p>
       <p><span class="label">Data</span> Stack traces, device model, Android version, app
       version, free memory and storage, and a random Crashlytics installation identifier.</p>
     </div>
@@ -394,41 +403,64 @@
     </div>
 
     <div class="svc">
-      <h3>Google Drive backup (optional)</h3>
-      <p><span class="label">Purpose</span> Saving your study progress to your own Google Drive
-      and restoring it. It starts when you tap a Google Drive button on the Back up data screen, or
-      when you sign in with Google for the leaderboard and allow Drive access; after that a backup is
-      also made automatically once a day when there is new progress, until you turn off the Automatic
-      backup switch on the Back up data screen. When you sign in on a phone with no progress yet, the
-      latest backup is read so it can be offered; it is restored only if you choose Restore.</p>
+      <h3>Google Drive backup (optional, off by default)</h3>
+      <p><span class="label">Purpose</span> Saving an extra copy of your study progress to your own Google Drive
+      and restoring it. It starts only when you turn it on or tap a Google Drive button on the Back up data screen; after
+      that a backup is also made automatically once a day when there is new progress, until you turn the switch off. If you
+      choose &ldquo;Look in Google Drive&rdquo; on a phone with no progress yet, the latest backup is read so it can be
+      offered; it is restored only if you choose Restore.</p>
       <p><span class="label">Data</span> The backup file (your study progress, including Toku-sensei chat history
       and Memory) goes directly from
       your phone to your Google account. The developer has no access to it. TokuGo requests only
       permission for files it creates itself (the <code>drive.file</code> scope), so it cannot see
       anything else in your Drive. Your Google email address is shown on the Back up data screen
       and kept on your phone. TokuGo keeps your seven latest backups and deletes older ones. If you
-      join the leaderboard, Drive backup uses the same Google account. Use
+      are signed in to TokuGo, Drive backup uses the same Google account unless you connected another one before. Use
       of this data follows the Google API Services User Data Policy, including its Limited Use
       requirements.</p>
+    </div>
+
+    <div class="svc" id="account-progress">
+      <h3>Progress saved to your TokuGo account (optional): Firebase Authentication &amp; Cloud Firestore</h3>
+      <p><span class="label">Purpose</span> Keeping a copy of your study progress so that it is not lost and can be
+      restored on another phone. It runs only if you sign in with Google and let TokuGo save your progress. You can use it without
+      joining the leaderboard (&ldquo;Just save my progress&rdquo;): then no nickname is created and you do not appear on it.</p>
+      <p><span class="label">Data</span> Firebase Authentication receives your Google account identity (name, email address, profile
+      photo address and account ID). Cloud Firestore (a Google data centre in Jakarta) stores, under your account ID:</p>
+      <ul>
+        <li>your study progress: vocabulary and kanji cards with their schedule and stage, hiragana, katakana and grammar
+        lessons, XP and daily statistics, study goal, bookmarks, audio decks, game results, and reading progress;</li>
+        <li>your history: every card rating, quiz sessions, practice exams with your answers and scores, and item reports;</li>
+        <li>a small summary: last study day, streak, whether today's target is met, number of words and kanji known, number and
+        time of cards due, the level you study, app language, time zone, and whether the reminder is on;</li>
+        <li>the time it was saved, and one &ldquo;Previous copy&rdquo; so that a mistake can be undone.</li>
+      </ul>
+      <p><strong>Not included:</strong> Toku-sensei chats and Memory, stories from your words, and your voice.</p>
+      <p>Only your own account can read, change or delete this copy; other users cannot. It is encrypted in transit and in the
+      file format, but the key is in the app, so <strong>the developer can technically read it</strong>. We use it only to save and
+      restore your progress and to handle your requests. It is not used for ads and not sold.</p>
+      <p>Turn off Auto-save on the Back up data screen to stop sending; the copy already saved stays until you delete it. To delete
+      it, see section 11.</p>
     </div>
 
     <div class="svc">
       <h3>Leaderboard (optional): Firebase Authentication &amp; Cloud Firestore</h3>
       <p><span class="label">Purpose</span> Signing in with Google and showing the weekly and
-      all-time XP leaderboard. It runs only if you tap &ldquo;Sign in with Google&rdquo; or
-      &ldquo;Join&rdquo;; otherwise nothing is sent.</p>
+      all-time XP leaderboard, the leaderboards for mastered words and mastered kanji, and the all-time scoreboard of each game. It runs only if you
+      choose a nickname and join; signing in alone does not put you on the leaderboard.</p>
       <p><span class="label">Data</span> Firebase Authentication receives your Google account
-      identity (email address and account ID) to create your leaderboard account; the email is not
-      shown to other users. Cloud Firestore (a Google data centre in Jakarta) stores the nickname you
-      choose, a built-in avatar number, your XP this week and in total, and the time of the last
-      update. It also stores the profile shown when someone taps your name: your level is worked out from your total
+      identity (email address and account ID) to create your TokuGo account; the email is not shown to other users. Cloud Firestore (a Google data centre in Jakarta) stores the nickname you
+      choose, a built-in avatar number, your XP this week, last week and in total, the number of words and kanji you have mastered (now and this
+      week, used for their leaderboards), and the time of the last update. For each game you have played (Daily guess, Word Rain, Shiritori, Kanji Merge) it stores one score (best
+      single game, total points or total stars) with a copy of your nickname, avatar and chosen photo address; the score is
+      sent only after a new record, new stars or a finished Daily guess. It also stores the profile shown when someone taps your name: your level is worked out from your total
       XP, plus your current streak, the number of words and kanji you have mastered, the number of achievements and
       the five most recent ones, the JLPT level you are studying, the month you started, and a short bio (at most 80
       characters) only if you write one yourself. If you yourself choose &ldquo;Google account photo&rdquo; as your avatar, the address of your
       Google account profile photo is stored too; the photo itself stays on Google's servers and is
       loaded from there. The photo is never set automatically, and its address is removed as soon as you
       pick a built-in avatar again or delete the account. Your nickname, avatar (including a photo you
-      chose), XP, bio and profile numbers are visible to all TokuGo users. If you report another user, the report
+      chose), XP, game scores, bio and profile numbers are visible to all TokuGo users. If you report another user, the report
       contains your account ID, the reported account ID, that name, and their photo address and bio if they have them;
       the developer reads it to check for offensive names, photos or bios. You can sign out at any time, and delete the
       account with its data (section 11).</p>
@@ -437,8 +469,9 @@
     <div class="svc" id="ai-features">
       <h3>AI features (optional): Firebase AI Logic with Gemini models</h3>
       <p><span class="label">Purpose</span> Toku-sensei (chat assistant), AI speaking practice, sentence check, Ask AI,
-      and stories from your words. They run only if you sign in and use them yourself; otherwise nothing is sent to
-      an AI model.</p>
+      stories from your words, and &quot;Why was it wrong?&quot; after a wrong quiz answer. They run only if you sign in and
+      use them yourself; otherwise nothing is sent to an AI model. They are only for users aged 18 or older, as Google
+      requires: the app asks you to confirm this once, before the first AI request.</p>
       <p><span class="label">Data</span> Sent to Google's Gemini models each time you use a feature:</p>
       <ul>
         <li><strong>Toku-sensei:</strong> your message and the last 12 messages of that chat; the notes in Memory
@@ -453,9 +486,13 @@
         search suggestions shown under the answer come from Google; tapping one opens it in your browser.</li>
         <li><strong>AI speaking practice:</strong> the conversation you chose and the recognized text of what you said
         (or what you typed). Your voice recording is not sent.</li>
-        <li><strong>Sentence check:</strong> the sentence you wrote and the pattern being practised.</li>
+        <li><strong>Sentence check:</strong> the sentence you wrote (in Japanese or in your own language) and the word or
+        pattern being practised.</li>
         <li><strong>Ask AI:</strong> the practice question being discussed, your answer, and your question.</li>
         <li><strong>Stories from your words:</strong> a few words you have already memorized, your level and the story theme.</li>
+        <li><strong>Why was it wrong?:</strong> the kind of question, the answer you picked and the correct one (the word or
+        kanji, its reading and meaning), and which explanation you asked for. Seeing the two answers side by side sends
+        nothing.</li>
         <li>The app language, and an app-authenticity signal from Firebase App Check and Google Play Integrity that
         protects the service from abuse.</li>
       </ul>
@@ -477,9 +514,19 @@
     </div>
 
     <div class="svc">
-      <h3>Google Play Install Referrer</h3>
+      <h3>Google Play Install Referrer and TokuGo partner links</h3>
       <p><span class="label">Purpose</span> Used automatically by the Google SDKs above to
-      determine the install source, for example an ad campaign.</p>
+      determine the install source, for example an ad campaign. In versions with the TokuGo Partner program, the app
+      also reads it once after installing to see whether you came through a partner's link (a code such as
+      <code>aff=ABC01</code>), so that the partner can earn a commission if you buy Premium. A partner code can also be
+      entered by hand in Settings within 7 days of installing.</p>
+      <p><span class="label">Data</span> The partner code is stored on your phone and sent to RevenueCat as an attribute of
+      your purchase record (see above). The app also sends the code and a random install number, not linked to your
+      account, to TokuGo's server (Google Cloud Functions and Cloud Firestore) to count installs. When you buy, RevenueCat
+      notifies that server, which keeps the product, price, currency, date, transaction number and your purchase user
+      identifier together with the partner code, to calculate the commission. <strong>The partner never sees your name,
+      email, account or study records</strong>; partners see only the date, product, status and commission amount. If you
+      did not install through a partner link and enter no code, nothing is sent for this.</p>
     </div>
 
     <div class="svc">
@@ -517,7 +564,7 @@
     <h2>6. App permissions and why</h2>
     <div class="perm">
       <div><b>Internet and network state</b><span>Loading ads, sending usage statistics and crash reports,
-      checking purchases, loading Japanese Reading, and running the leaderboard and AI features.</span></div>
+      checking purchases, loading Japanese Reading, saving progress to your account, and running the leaderboard and AI features.</span></div>
       <div><b>Notifications</b><span>Daily study reminders, alerts when cards are due, and the
       player controls while an audio deck is playing. You may decline; the app works normally
       without notifications.</span></div>
@@ -557,6 +604,8 @@
     or another minimum age that applies in your country. We do not knowingly collect data from
     children. If you are a parent or guardian and believe your child has provided data through
     this app, contact us and we will address it.</p>
+    <p>The AI features are only for users aged 18 or older (section 5). Everything else in the app works
+    without them.</p>
 
     <h2>9. How long data is kept</h2>
     <p><strong>On your phone:</strong> until you delete it within the app or uninstall the
@@ -565,22 +614,27 @@
     service. Crash reports and analytics data are kept for a limited period, then deleted or
     retained only in aggregate form. Backups in your Google Drive stay there until you delete
     them.</p>
-    <p><strong>Leaderboard:</strong> the account and its data (nickname, avatar, XP, bio, profile numbers) are kept until
+    <p><strong>Leaderboard:</strong> the account and its data (nickname, avatar, XP, game scores, bio, profile numbers) are kept until
     you delete the account. Name reports are kept until they have been reviewed, then deleted.</p>
+    <p><strong>Progress in your TokuGo account:</strong> kept until you delete it or delete your account, including after you
+    sign out, turn off Auto-save or uninstall the app. &ldquo;Previous copy&rdquo; is replaced by a newer one over time; one created
+    because you chose between two copies or started over is protected from automatic replacement for 30 days.</p>
     <p><strong>AI features:</strong> monitoring records of requests and replies are generally kept for at most 30 days.</p>
     <p><strong>AI credits:</strong> the account ID and the number of credits used are kept after the account is deleted, so
     that free credits cannot be claimed repeatedly. They contain only a random identifier and one number.</p>
     <p><strong>RevenueCat:</strong> purchase history is kept for as long as needed to handle entitlements, refunds and
     legal obligations.</p>
+    <p><strong>Partner links:</strong> install counts and the purchase records linked to a partner code are kept for as long
+    as needed to calculate and pay commissions and to keep payment records.</p>
 
     <h2>10. Your rights</h2>
-    <p>Apart from the account you choose to create, purchase records, and AI feature records (sections 5 and 9), we hold no
+    <p>Apart from the account you choose to create and the progress saved in it, purchase records, and AI feature records (sections 5 and 9), we hold no
     data about you on any server, so you can exercise most rights yourself, immediately:</p>
     <ul>
-      <li><strong>Access:</strong> everything is on your phone. Use the backup export to read it
+      <li><strong>Access:</strong> your study data is on your phone, and the copy in your account has the same content. Use the backup export to read it
       as a file.</li>
       <li><strong>Deletion:</strong> uninstall the app &mdash; all local data goes with it. A
-      leaderboard account is deleted separately (section 11, Route 3).</li>
+      TokuGo account and the progress saved in it are deleted separately (section 11, Route 3).</li>
       <li><strong>Opt out of personalised ads:</strong> see section 7.</li>
       <li>If you are in a region with data protection laws, such as the GDPR in the European
       Union and the United Kingdom, the CCPA in California, or the PDP Law in Indonesia, you
@@ -592,8 +646,8 @@
     <h2 id="delete-data">11. Deleting your data</h2>
     <p>This section applies to the <strong>TokuGo</strong> Android app
     (<code>com.tokugo.app</code>) on Google Play. There are three routes. The first is enough for
-    almost everyone; if you have signed in to a TokuGo account (leaderboard or AI features), also use Route 3, because
-    uninstalling the app does not delete the account.</p>
+    almost everyone; if you have signed in to a TokuGo account (saved progress, leaderboard or AI features), also use Route 3, because
+    uninstalling the app does not delete the account or the progress saved in it.</p>
 
     <h3>Route 1 &mdash; delete it yourself, immediately</h3>
     <ol>
@@ -644,8 +698,12 @@
     you used for your TokuGo account, with the subject <strong>Delete TokuGo account</strong>, and state
     your nickname. We delete it within <strong>30 days</strong> and reply to your email. The same
     instructions are at <a href="https://tokugo.my.id/hapus-akun/?lang=en">tokugo.my.id/hapus-akun</a>.</p>
-    <p>What is deleted: the Firebase Authentication account (email address and account ID), your
-    nickname, avatar, bio, leaderboard XP and profile numbers, and any name reports you sent. XP on your phone and your Google Drive backups are not deleted.
+    <p><strong>Only the saved progress, not the account:</strong> open Back up data &rarr; Delete All Data and tick &ldquo;Also
+    delete the copy in my account&rdquo;. This also clears the progress on that phone, so export a backup file first if you want to
+    keep it. You can also ask us by email.</p>
+    <p>What is deleted: the Firebase Authentication account (email address and account ID), the copy of your progress on the
+    server including the previous copy and the summary, your
+    nickname, avatar, bio, leaderboard XP, game scores and profile numbers, and any name reports you sent. Progress on your phone and your Google Drive backups are not deleted.
     What is kept: the account ID with the number of AI credits used, and purchase history at Google Play and RevenueCat
     (section 9). Premium you have bought stays yours through your Google Play account.</p>
 
@@ -653,7 +711,7 @@
     <ul>
       <li><strong>On your phone:</strong> no additional retention at all. The data is gone the
       moment the app is uninstalled.</li>
-      <li><strong>On our side:</strong> leaderboard data is gone once the account is deleted; what remains is only what section 9
+      <li><strong>On our side:</strong> leaderboard data and saved progress are gone once the account is deleted; what remains is only what section 9
       lists (AI credits used, AI feature monitoring records, and purchase history).</li>
       <li><strong>In Google services:</strong> according to the retention period that applies to
       each service, after which it is deleted or kept only in aggregate form that cannot be linked
@@ -664,16 +722,15 @@
     <h2>12. International processing</h2>
     <p>Google services and RevenueCat process data in data centres across many countries, including the United
     States. By using this app you understand that such technical data may be processed outside
-    your country of residence. Leaderboard data and the number of AI credits used in Cloud Firestore are stored in a Google data
+    your country of residence. Progress saved to your account, leaderboard data and the number of AI credits used in Cloud Firestore are stored in a Google data
     centre in Jakarta, Indonesia; Firebase Authentication is processed by Google in many
     countries.</p>
 
     <h2>13. Security</h2>
     <p>Your study records sit in the app's private storage, protected by Android and unreadable
-    by other apps. Apart from what you send through the AI features, study data is not sent to our servers (a Google Drive backup
-    goes to your own Google account). The leaderboard stores only nicknames, avatars and XP; Firebase security rules
-    let only the account owner change their data, and everything is sent over encrypted
-    connections.</p>
+    by other apps. Study data reaches our server only if you save your progress to your account or use the AI features (a Google Drive backup
+    goes to your own Google account). Firebase security rules let only the account owner read, change and delete their saved progress,
+    and only the account owner change their leaderboard data; everything is sent over encrypted connections.</p>
 
     <h2>14. Changes to this policy</h2>
     <p>If this policy changes, the "Effective" date at the top will be updated and significant
@@ -695,23 +752,24 @@
   <main lang="id">
     <header>
       <h1>Kebijakan Privasi TokuGo</h1>
-      <p class="stamp">Berlaku sejak 2 Desember 2026 &middot; Versi 3.1 &middot; Pengembang: Amdigra Creative Dev</p>
+      <p class="stamp">Berlaku sejak 26 Desember 2026 &middot; Versi 3.5 &middot; Pengembang: Amdigra Creative Dev</p>
     </header>
 
     <div class="tldr">
       <p><strong>Ringkasnya.</strong> TokuGo bisa dipakai penuh tanpa akun dan tidak pernah
-      meminta nomor teleponmu. Catatan belajarmu disimpan di dalam HP-mu sendiri dan tidak
-      dikirim ke pengembang, kecuali yang disebut di bawah. Yang keluar dari HP tanpa kamu minta
+      meminta nomor teleponmu. Catatan belajarmu disimpan di dalam HP-mu sendiri; salinannya
+      masuk ke server TokuGo hanya kalau kamu masuk akun dan membiarkan TokuGo menyimpannya. Yang keluar dari HP tanpa kamu minta
       hanyalah data teknis milik layanan yang kami pakai untuk menampilkan iklan, mengukur pemakaian
-      aplikasi dan hasil iklan TokuGo, mengurus pembelian, dan menerima laporan kerusakan. Empat
-      pengecualian yang kamu pilih sendiri: kalau kamu memakai
+      aplikasi dan hasil iklan TokuGo, mengurus pembelian, dan menerima laporan kerusakan. Lima
+      pengecualian yang kamu pilih sendiri: kalau kamu menyimpan progres di akun TokuGo, salinan progres belajarmu disimpan di Google
+      Firebase dan secara teknis bisa dibaca pengembang (bagian 5); kalau kamu memakai
       Latihan Ucap, suaramu diproses layanan pengenal suara di HP-mu (bagian 5) &mdash; TokuGo
       sendiri tidak merekam atau menyimpannya; kalau kamu memilih cadangan Google Drive, progresmu
       masuk ke Google Drive-mu sendiri, bukan ke pengembang; kalau kamu ikut papan peringkat,
       kamu masuk dengan akun Google lalu nama panggilan, avatar, jumlah XP-mu, bio singkat yang kamu tulis
       sendiri (kalau ada), dan beberapa angka profil disimpan di Google Firebase dan terlihat oleh pengguna
       TokuGo lain; dan kalau kamu memakai fitur AI
-      (Toku-sensei, Latihan bicara, Periksa kalimatku, Tanya AI, Cerita dari kataku), tulisanmu dan
+      (Toku-sensei, Latihan bicara, Periksa kalimatku, Tanya AI, Cerita dari kataku, Kenapa salah?), tulisanmu dan
       sebagian data belajarmu dikirim ke model Gemini milik Google untuk dijawab; kalau kamu menyalakan Web di
       Toku-sensei, model juga bisa mencari di Google Penelusuran (bagian 5). Akunmu
       bisa kamu hapus kapan saja (bagian 11). Kami tidak menjual data pribadimu.</p>
@@ -720,8 +778,8 @@
     <h2>1. Tentang kebijakan ini</h2>
     <p>Kebijakan ini menjelaskan data apa yang ditangani aplikasi Android <strong>TokuGo</strong>
     (nama paket <code>com.tokugo.app</code>) yang tersedia di Google Play, dan apa yang terjadi
-    pada data itu. Sebagian fitur yang disebut di sini (fitur AI dan Kredit AI, RevenueCat, Bacaan Jepang)
-    hanya ada di versi sesudah 2.3; di versi yang lebih lama data untuk fitur itu tidak dikirim.</p>
+    pada data itu. Sebagian fitur yang disebut di sini hanya ada di versi yang lebih baru: fitur AI dan Kredit AI, RevenueCat, dan
+    Bacaan Jepang di versi sesudah 2.3, dan simpan progres di akun TokuGo di versi sesudah 3.1. Di versi yang lebih lama data untuk fitur itu tidak dikirim.</p>
     <p>Penanggung jawab aplikasi: <strong>Amdigra Creative Dev</strong>, pengembang TokuGo di Google Play
     (nama aplikasinya di Play: &ldquo;TokuGo Learn Japanese JLPT JFT&rdquo;). Kontak ada di bagian 15.</p>
 
@@ -729,23 +787,24 @@
     <ul>
       <li>Akun tidak wajib dan kami tidak pernah meminta nomor telepon. Aplikasi bisa dipakai
       penuh tanpa login. Login Google hanya muncul kalau kamu
-      memilih cadangan Google Drive, ikut papan peringkat, atau memakai fitur AI (bagian 5).</li>
+      memilih menyimpan progres di akun, memakai cadangan Google Drive, ikut papan peringkat, atau memakai fitur AI (bagian 5).</li>
       <li>Tidak ada akses ke kontak, kamera, galeri foto, SMS, atau lokasi GPS. Aplikasi tidak
       meminta izin-izin itu sama sekali.</li>
       <li>Tidak ada rekaman suara. Mikrofon hanya dipakai di Latihan Ucap, Latihan bicara, dan obrolan
       Toku-sensei, baru setelah kamu mengizinkannya, dan suaramu tidak direkam atau disimpan aplikasi (lihat bagian 5
       dan 6).</li>
       <li>Catatan belajar &mdash; kata yang kamu pelajari, nilai kuis, hasil ujian &mdash; tidak dikirim
-      ke pengembang selama kamu tidak memakai fitur AI. Papan peringkat hanya menerima jumlah XP dan beberapa
+      ke pengembang selama kamu tidak menyimpan progres di akun TokuGo dan tidak memakai fitur AI. Papan peringkat hanya menerima jumlah XP dan beberapa
       angka profil (rinciannya di bagian 5), bukan
       kata atau jawabanmu. Yang dikirim saat kamu memakai fitur AI disebut satu per satu di bagian 5.</li>
       <li>Kami tidak melatih model AI dengan datamu.</li>
       <li>Kami tidak menjual data pribadi kepada siapa pun.</li>
     </ul>
 
-    <h2>3. Data yang disimpan di HP-mu saja</h2>
+    <h2>3. Data yang disimpan di HP-mu</h2>
     <p>Semua hal berikut hidup di penyimpanan pribadi aplikasi pada HP-mu, tidak dapat dibaca
-    aplikasi lain, dan <strong>hilang seluruhnya begitu kamu meng-uninstall TokuGo</strong>:</p>
+    aplikasi lain, dan <strong>hilang seluruhnya begitu kamu meng-uninstall TokuGo</strong>. Kalau kamu menyimpan progres di akun
+    TokuGo, data belajar di daftar ini juga disalin ke server; bagian 5 menyebut persis apa yang disalin dan apa yang tidak.</p>
     <ul>
       <li>Progres belajar: kartu hafalan kosakata dan kanji, riwayat setiap penilaian kartu,
       jadwal ulangan berikutnya, dan tahap penguasaan tiap kata.</li>
@@ -767,7 +826,9 @@
       <li>Kalau kamu ikut papan peringkat: salinan nama panggilan, nomor avatar, dan alamat email
       akun Google-mu untuk ditampilkan di menu samping, serta waktu kiriman XP terakhir.</li>
       <li>Kalau kamu memakai fitur AI: paling banyak 20 cerita terakhir dari Cerita dari kataku, dan paling
-      banyak 200 catatan pemakaian Kredit AI (fitur apa, kapan, berapa kredit).</li>
+      banyak 200 catatan pemakaian Kredit AI (fitur apa, kapan, berapa kredit). Juga pernyataanmu bahwa kamu berusia 18
+      tahun ke atas, dan, kalau layanan AI menolak wilayahmu, catatan penolakan itu (dipakai paling lama 24 jam);
+      keduanya hanya ada di HP ini dan tidak ikut cadangan Android.</li>
       <li>Kalau kamu memakai Toku-sensei: riwayat obrolan (paling banyak 50 obrolan terbaru, dengan pesan, sumber,
       dan saran penelusurannya) dan Ingatan, catatan singkat tentang dirimu yang disimpan Toku-sensei dari
       obrolan (paling banyak 30, misalnya targetmu atau tanggal ujianmu). Hapus obrolan di Riwayat; lihat, hapus,
@@ -783,13 +844,16 @@
     mengunggahnya ke mana pun; berkas itu sepenuhnya milikmu. Sejak 17 November 2026 isi berkas
     cadangan dienkripsi supaya tidak bisa diubah dengan penyunting teks; berkas cadangan JSON lama
     tetap bisa dipulihkan.</p>
-    <p><strong>Cadangan Google Drive.</strong> Kalau kamu mengetuk tombol Google Drive di layar
-    Cadangkan Data, atau masuk Google untuk papan peringkat lalu mengizinkan akses Drive, progresmu
-    disimpan ke Google Drive-mu sendiri. Sesudah itu TokuGo juga mencadangkannya otomatis sekali sehari
-    selama ada progres baru; saklar Cadangan otomatis di layar Cadangkan Data mematikannya. Kalau HP-mu
-    belum punya progres belajar saat kamu masuk, TokuGo mencari cadangan terbaru di Drive akun itu dan
-    menanyakan dulu apakah ingin dipulihkan. Rinciannya di bagian 5. Tanpa salah satu dari kedua
-    langkah itu, aplikasi tidak meminta login dan tidak mengunggah apa pun ke Drive.</p>
+    <p><strong>Akun TokuGo.</strong> Kalau kamu masuk dengan Google dan membiarkan TokuGo menyimpan progresmu, salinannya ada
+    di akunmu di server TokuGo (Google Firebase) dan diperbarui sesudah kamu belajar, supaya bisa dilanjutkan di HP baru. Kalau
+    kamu sudah masuk akun sebelum fitur ini ada, tidak ada yang dikirim sampai kamu mengetuk &ldquo;Simpan progresku&rdquo;. Saklar
+    Simpan otomatis di layar Cadangkan Data menghentikannya kapan saja. Rinciannya di bagian 5.</p>
+    <p><strong>Cadangan Google Drive.</strong> Ini pilihan, dan mati selama tidak kamu nyalakan. Kalau kamu menyalakannya atau
+    mengetuk tombol Google Drive di layar Cadangkan Data, progresmu disimpan ke Google Drive-mu sendiri. Sesudah itu TokuGo juga mencadangkannya otomatis sekali sehari
+    selama ada progres baru; saklarnya di layar Cadangkan Data mematikannya. Kalau HP-mu dan akun TokuGo-mu sama-sama
+    belum punya progres, kamu bisa memilih &ldquo;Cari di Google Drive&rdquo;, dan TokuGo bertanya dulu sebelum memulihkan apa pun.
+    Kalau Drive-mu tertaut sejak versi lama, ia tetap menyala sampai kamu mematikannya. Rinciannya di bagian 5. Selama tidak kamu nyalakan, aplikasi tidak
+    meminta izin Drive dan tidak mengunggah apa pun ke Drive.</p>
     <p><strong>Berkas audio unduhan.</strong> Pengguna Premium bisa menyimpan sebuah deck audio
     sebagai berkas audio (M4A). Berkas itu dibuat di HP-mu sendiri oleh mesin pembaca teks HP,
     lalu disimpan ke lokasi yang <strong>kamu</strong> pilih lewat pemilih berkas Android.
@@ -835,20 +899,22 @@
       layar yang dibuka, kejadian bawaan seperti aplikasi dibuka atau diperbarui, pembelian Premium dan Kredit AI
       lewat Google Play (produk dan harganya, tanpa data kartu atau pembayaranmu), model
       perangkat, versi Android, bahasa, dan perkiraan negara dari alamat IP. Selain itu aplikasi
-      mengirim enam kejadian buatan sendiri yang hanya berisi jenis dan jumlah: sesi belajar
+      mengirim tujuh kejadian buatan sendiri yang hanya berisi jenis dan jumlah: sesi belajar
       selesai (kosakata, kanji, atau kuis kana, dan berapa kartu atau soal), mini kuis selesai (jenis kuisnya dan
       berapa soal), layar Premium dibuka (dari tombol mana),
       lembar pembayaran Google Play dibuka (paket yang dipilih saja, tanpa harga), hasil pembelian
-      Premium (berhasil, batal, atau gagal, tanpa data pembayaran), dan latihan
-      ujian selesai (jenis ujiannya saja). Kata yang kamu pelajari, jawabanmu, nilai kuis, skor,
+      Premium (berhasil, batal, atau gagal, tanpa data pembayaran), latihan
+      ujian selesai (jenis ujiannya saja), dan game selesai (game yang mana, mode atau tahapnya, dan berapa soal).
+      Kata yang kamu pelajari, jawabanmu, nilai kuis, skor game, skor ujian,
       dan hasil ujian tidak pernah ikut terkirim.</p>
     </div>
 
     <div class="svc">
       <h3>Firebase Crashlytics</h3>
       <p><span class="label">Untuk</span> Menerima laporan ketika aplikasi berhenti mendadak,
-      atau ketika sebuah proses gagal di tengah jalan (misalnya mencadangkan data atau memproses
-      pembelian), supaya bisa diperbaiki.</p>
+      atau ketika sebuah proses gagal di tengah jalan (misalnya mencadangkan data, memproses
+      pembelian, atau permintaan AI), supaya bisa diperbaiki. Tulisanmu di fitur AI tidak pernah ikut
+      di laporan ini.</p>
       <p><span class="label">Data</span> Jejak kesalahan (stack trace), model perangkat, versi
       Android, versi aplikasi, sisa memori dan ruang penyimpanan, serta pengenal pemasangan acak
       dari Crashlytics.</p>
@@ -895,40 +961,67 @@
     </div>
 
     <div class="svc">
-      <h3>Cadangan Google Drive (pilihan)</h3>
-      <p><span class="label">Untuk</span> Menyimpan progres belajarmu ke Google Drive-mu sendiri
-      dan memulihkannya. Dimulai saat kamu mengetuk tombol Google Drive di layar Cadangkan Data, atau
-      saat kamu masuk Google untuk papan peringkat dan mengizinkan akses Drive; sesudah itu cadangan juga
-      dibuat otomatis sekali sehari kalau ada progres baru, sampai kamu mematikan saklar Cadangan
-      otomatis di layar Cadangkan Data. Saat kamu masuk di HP yang belum punya progres, cadangan terbaru
-      dibaca untuk ditawarkan; isinya baru dipulihkan kalau kamu memilih Pulihkan.</p>
+      <h3>Cadangan Google Drive (pilihan, bawaannya mati)</h3>
+      <p><span class="label">Untuk</span> Menyimpan salinan tambahan progres belajarmu ke Google Drive-mu sendiri
+      dan memulihkannya. Baru dimulai saat kamu menyalakannya atau mengetuk tombol Google Drive di layar Cadangkan Data; sesudah
+      itu cadangan juga dibuat otomatis sekali sehari kalau ada progres baru, sampai saklarnya kamu matikan. Kalau kamu memilih
+      &ldquo;Cari di Google Drive&rdquo; di HP yang belum punya progres, cadangan terbaru dibaca untuk ditawarkan; isinya baru
+      dipulihkan kalau kamu memilih Pulihkan.</p>
       <p><span class="label">Data</span> Berkas cadangan (progres belajarmu, termasuk riwayat obrolan dan Ingatan
       Toku-sensei) langsung dikirim dari
       HP-mu ke akun Google-mu. Pengembang tidak punya akses ke berkas itu. TokuGo hanya meminta izin
       untuk berkas buatannya sendiri (izin <code>drive.file</code>), jadi tidak bisa melihat isi lain
       di Drive-mu. Alamat email Google-mu ditampilkan di layar Cadangkan Data dan disimpan di HP-mu.
-      TokuGo menyimpan tujuh cadangan terbaru dan menghapus yang lebih lama. Kalau kamu ikut papan
-      peringkat, cadangan Drive memakai akun Google yang sama. Penggunaan data ini
+      TokuGo menyimpan tujuh cadangan terbaru dan menghapus yang lebih lama. Kalau kamu masuk akun TokuGo,
+      cadangan Drive memakai akun Google yang sama, kecuali kamu dulu sudah menautkan akun lain. Penggunaan data ini
       mengikuti Kebijakan Data Pengguna Layanan API Google, termasuk ketentuan Penggunaan
       Terbatas.</p>
+    </div>
+
+    <div class="svc" id="progres-akun">
+      <h3>Progres tersimpan di akun TokuGo (pilihan): Firebase Authentication &amp; Cloud Firestore</h3>
+      <p><span class="label">Untuk</span> Menyimpan salinan progres belajarmu supaya tidak hilang dan bisa dipulihkan di HP lain.
+      Hanya berjalan kalau kamu masuk dengan Google dan membiarkan TokuGo menyimpan progresmu. Kamu bisa memakainya tanpa ikut
+      papan peringkat (&ldquo;Simpan progres saja&rdquo;): tidak ada nama panggilan yang dibuat dan kamu tidak tampil di papan.</p>
+      <p><span class="label">Data</span> Firebase Authentication menerima identitas akun Google-mu (nama, alamat email, alamat foto
+      profil, dan ID akun). Cloud Firestore (pusat data Google di Jakarta) menyimpan, di bawah ID akunmu:</p>
+      <ul>
+        <li>progres belajarmu: kartu kosakata dan kanji beserta jadwal dan tahapnya, hiragana, katakana, dan pelajaran tata
+        bahasa, XP dan statistik harian, target belajar, tanda, deck audio, hasil game, dan progres bacaan;</li>
+        <li>riwayatmu: setiap penilaian kartu, sesi kuis, latihan ujian beserta jawaban dan skornya, dan laporan item;</li>
+        <li>ringkasan kecil: hari belajar terakhir, streak, apakah target hari ini tercapai, jumlah kata dan kanji hafal, jumlah
+        dan waktu kartu jatuh tempo, level yang kamu pelajari, bahasa aplikasi, zona waktu, dan apakah pengingat menyala;</li>
+        <li>waktu penyimpanannya, dan satu &ldquo;Salinan sebelumnya&rdquo; supaya salah pilih masih bisa dibatalkan.</li>
+      </ul>
+      <p><strong>Tidak ikut:</strong> obrolan dan Ingatan Toku-sensei, Cerita dari kataku, dan suaramu.</p>
+      <p>Hanya akunmu sendiri yang bisa membaca, mengubah, dan menghapus salinan ini; pengguna lain tidak bisa. Isinya dienkripsi
+      saat dikirim dan di format berkasnya, tetapi kuncinya ada di aplikasi, jadi <strong>pengembang secara teknis bisa
+      membacanya</strong>. Kami memakainya hanya untuk menyimpan dan memulihkan progresmu serta mengurus permintaanmu. Tidak
+      dipakai untuk iklan dan tidak dijual.</p>
+      <p>Matikan Simpan otomatis di layar Cadangkan Data untuk berhenti mengirim; salinan yang sudah tersimpan tetap ada sampai
+      kamu menghapusnya. Cara menghapusnya di bagian 11.</p>
     </div>
 
     <div class="svc">
       <h3>Papan peringkat (pilihan): Firebase Authentication &amp; Cloud Firestore</h3>
       <p><span class="label">Untuk</span> Masuk dengan akun Google dan menampilkan papan peringkat
-      XP mingguan dan sepanjang waktu. Hanya berjalan kalau kamu mengetuk &ldquo;Masuk dengan
-      Google&rdquo; atau &ldquo;Ikut&rdquo;; tanpa itu tidak ada yang dikirim.</p>
+      XP mingguan dan sepanjang waktu, papan jumlah kata dan kanji yang dikuasai, serta papan skor sepanjang waktu tiap game. Hanya berjalan kalau kamu
+      memilih nama panggilan dan ikut; masuk akun saja tidak membuatmu tampil di papan.</p>
       <p><span class="label">Data</span> Firebase Authentication menerima identitas akun Google-mu
-      (alamat email dan ID akun) untuk membuat akun papan peringkat; email itu tidak tampil kepada
+      (alamat email dan ID akun) untuk membuat akun TokuGo; email itu tidak tampil kepada
       pengguna lain. Cloud Firestore (pusat data Google di Jakarta) menyimpan nama panggilan yang kamu
-      pilih, nomor avatar bawaan, XP minggu ini dan XP total, serta waktu kiriman terakhir. Ia juga menyimpan
+      pilih, nomor avatar bawaan, XP minggu ini, XP minggu lalu, dan XP total, jumlah kata dan kanji yang kamu kuasai (sekarang dan minggu ini, untuk
+      papan peringkatnya), serta waktu kiriman terakhir. Untuk tiap game yang pernah
+      kamu mainkan (Tebak harian, Hujan Kata, Shiritori, Gabung Kanji) disimpan satu skor (skor terbaik satu permainan,
+      jumlah poin, atau jumlah bintang) beserta salinan nama panggilan, avatar, dan alamat foto pilihanmu; skor hanya
+      dikirim sesudah rekor baru, bintang baru, atau Tebak harian selesai. Ia juga menyimpan
       profil yang tampil saat orang mengetuk namamu: level dihitung dari XP total, ditambah streak saat ini,
       jumlah kata dan kanji yang kamu kuasai, jumlah pencapaian dan lima yang terbaru, level JLPT yang sedang
       kamu pelajari, bulan mulai belajar, dan bio singkat (paling banyak 80 huruf) hanya kalau kamu sendiri
       menulisnya. Kalau kamu sendiri memilih &ldquo;Foto akun Google&rdquo; sebagai avatar, alamat foto profil akun Google-mu juga
       disimpan; fotonya tetap di server Google dan dimuat dari sana. Foto tidak pernah dipasang
       otomatis, dan alamatnya terhapus begitu kamu memilih avatar bawaan lagi atau menghapus akun. Nama
-      panggilan, avatar (termasuk foto yang kamu pilih), XP, bio, dan angka profil terlihat oleh semua
+      panggilan, avatar (termasuk foto yang kamu pilih), XP, skor game, bio, dan angka profil terlihat oleh semua
       pengguna TokuGo. Kalau kamu melaporkan pengguna lain, laporan berisi ID akunmu, ID akun yang
       dilaporkan, nama itu, serta alamat foto dan bionya kalau ada; pengembang membacanya untuk memeriksa
       nama, foto, atau bio yang kasar. Kamu bisa keluar kapan saja, dan menghapus akun
@@ -938,8 +1031,9 @@
     <div class="svc" id="fitur-ai">
       <h3>Fitur AI (pilihan): Firebase AI Logic dengan model Gemini</h3>
       <p><span class="label">Untuk</span> Toku-sensei (asisten obrolan), Latihan bicara, Periksa kalimatku, Tanya
-      AI, dan Cerita dari kataku. Hanya berjalan kalau kamu masuk akun dan memakainya sendiri; tanpa itu tidak ada
-      yang dikirim ke model AI.</p>
+      AI, Cerita dari kataku, dan &quot;Kenapa salah?&quot; sesudah jawaban kuis yang salah. Hanya berjalan kalau kamu masuk
+      akun dan memakainya sendiri; tanpa itu tidak ada yang dikirim ke model AI. Fitur ini hanya untuk pengguna berusia 18
+      tahun ke atas, sesuai syarat Google: aplikasi menanyakannya sekali, sebelum permintaan AI yang pertama.</p>
       <p><span class="label">Data</span> Yang dikirim ke model Gemini milik Google tiap kali kamu memakainya:</p>
       <ul>
         <li><strong>Toku-sensei:</strong> pesanmu dan 12 pesan terakhir obrolan itu; catatan Ingatan (hanya selama
@@ -955,9 +1049,12 @@
         peramban.</li>
         <li><strong>Latihan bicara:</strong> percakapan yang kamu pilih dan tulisan hasil pengenalan ucapanmu (atau
         yang kamu ketik). Rekaman suaramu tidak dikirim.</li>
-        <li><strong>Periksa kalimatku:</strong> kalimat yang kamu tulis dan pola yang dilatih.</li>
+        <li><strong>Periksa kalimatku:</strong> kalimat yang kamu tulis (dalam bahasa Jepang atau bahasamu sendiri) dan kata
+        atau pola yang dilatih.</li>
         <li><strong>Tanya AI:</strong> soal latihan yang dibahas, jawabanmu, dan pertanyaanmu.</li>
         <li><strong>Cerita dari kataku:</strong> beberapa kata yang sudah kamu hafal, levelmu, dan tema ceritanya.</li>
+        <li><strong>Kenapa salah?:</strong> jenis soalnya, jawaban yang kamu pilih dan yang benar (kata atau kanjinya, bacaan,
+        dan artinya), serta penjelasan mana yang kamu minta. Melihat kedua jawaban berdampingan tidak mengirim apa pun.</li>
         <li>Bahasa aplikasi, dan tanda keaslian aplikasi dari Firebase App Check dan Google Play Integrity supaya
         layanannya tidak disalahgunakan.</li>
       </ul>
@@ -979,9 +1076,19 @@
     </div>
 
     <div class="svc">
-      <h3>Google Play Install Referrer</h3>
+      <h3>Google Play Install Referrer dan link mitra TokuGo</h3>
       <p><span class="label">Untuk</span> Dipakai otomatis oleh SDK Google di atas untuk
-      mengetahui sumber pemasangan, misalnya dari kampanye iklan.</p>
+      mengetahui sumber pemasangan, misalnya dari kampanye iklan. Di versi yang memuat program Mitra TokuGo, aplikasi juga
+      membacanya sekali sesudah dipasang untuk melihat apakah kamu datang lewat link seorang mitra (kode seperti
+      <code>aff=ABC01</code>), supaya mitra itu mendapat komisi kalau kamu membeli Premium. Kode mitra juga bisa dimasukkan
+      sendiri di Pengaturan dalam 7 hari sesudah memasang.</p>
+      <p><span class="label">Data</span> Kode mitra disimpan di HP-mu dan dikirim ke RevenueCat sebagai keterangan catatan
+      pembelianmu (lihat di atas). Aplikasi juga mengirim kode itu dan nomor pemasangan acak, yang tidak terhubung dengan
+      akunmu, ke server TokuGo (Google Cloud Functions dan Cloud Firestore) untuk menghitung jumlah instal. Saat kamu
+      membeli, RevenueCat memberi tahu server itu, yang menyimpan produk, harga, mata uang, tanggal, nomor transaksi, dan
+      pengenal pengguna pembelianmu bersama kode mitra, untuk menghitung komisi. <strong>Mitra tidak pernah melihat nama,
+      email, akun, atau data belajarmu</strong>; mitra hanya melihat tanggal, produk, status, dan besar komisi. Kalau kamu
+      tidak memasang lewat link mitra dan tidak memasukkan kode, tidak ada yang dikirim untuk ini.</p>
     </div>
 
     <div class="svc">
@@ -1020,7 +1127,7 @@
     <h2>6. Izin aplikasi dan alasannya</h2>
     <div class="perm">
       <div><b>Internet dan status jaringan</b><span>Memuat iklan, mengirim statistik dan laporan kerusakan,
-      memeriksa pembelian, memuat Bacaan Jepang, serta menjalankan papan peringkat dan fitur AI.</span></div>
+      memeriksa pembelian, memuat Bacaan Jepang, menyimpan progres ke akunmu, serta menjalankan papan peringkat dan fitur AI.</span></div>
       <div><b>Notifikasi</b><span>Pengingat belajar harian, pemberitahuan saat kartu jatuh
       tempo, dan tombol kendali pemutar selagi deck audio diputar. Boleh ditolak; aplikasi tetap
       berjalan normal tanpa notifikasi.</span></div>
@@ -1060,6 +1167,8 @@
     13 tahun, atau batas usia lain yang berlaku di negaramu. Kami tidak dengan sengaja
     mengumpulkan data anak-anak. Bila kamu orang tua atau wali dan yakin anakmu memberikan data
     lewat aplikasi ini, hubungi kami dan akan kami tangani.</p>
+    <p>Fitur AI hanya untuk pengguna berusia 18 tahun ke atas (bagian 5). Bagian lain aplikasi tetap bisa
+    dipakai tanpa fitur itu.</p>
 
     <h2>9. Berapa lama data disimpan</h2>
     <p><strong>Di HP-mu:</strong> sampai kamu menghapusnya lewat aplikasi atau meng-uninstall
@@ -1068,22 +1177,27 @@
     layanan. Laporan kerusakan dan data analitik disimpan dalam jangka terbatas, lalu dihapus
     atau disimpan hanya dalam bentuk agregat. Cadangan di Google Drive-mu tetap di sana sampai
     kamu menghapusnya.</p>
-    <p><strong>Papan peringkat:</strong> akun dan datanya (nama panggilan, avatar, XP, bio, angka profil) disimpan
+    <p><strong>Papan peringkat:</strong> akun dan datanya (nama panggilan, avatar, XP, skor game, bio, angka profil) disimpan
     sampai kamu menghapus akun. Laporan nama disimpan sampai selesai diperiksa, lalu dihapus.</p>
+    <p><strong>Progres di akun TokuGo:</strong> disimpan sampai kamu menghapusnya atau menghapus akunmu, juga sesudah kamu keluar
+    akun, mematikan Simpan otomatis, atau menghapus aplikasi. &ldquo;Salinan sebelumnya&rdquo; lama-lama diganti yang lebih baru;
+    yang lahir karena kamu memilih di antara dua salinan atau mulai dari awal tidak diganti otomatis selama 30 hari.</p>
     <p><strong>Fitur AI:</strong> catatan pemantauan permintaan dan jawaban umumnya paling lama 30 hari.</p>
     <p><strong>Kredit AI:</strong> ID akun dan jumlah kredit terpakai tetap disimpan sesudah akun dihapus, supaya kredit
     gratis tidak bisa diambil berulang kali. Isinya hanya pengenal acak dan satu angka.</p>
     <p><strong>RevenueCat:</strong> riwayat pembelian disimpan selama diperlukan untuk mengurus hak, pengembalian
     dana, dan kewajiban hukum.</p>
+    <p><strong>Link mitra:</strong> jumlah instal dan catatan pembelian yang terhubung dengan kode mitra disimpan selama
+    diperlukan untuk menghitung dan membayar komisi serta menyimpan catatan pembayaran.</p>
 
     <h2>10. Hak kamu</h2>
-    <p>Selain akun yang kamu buat sendiri, catatan pembelian, dan catatan fitur AI (bagian 5 dan 9), kami tidak menyimpan
+    <p>Selain akun yang kamu buat sendiri dan progres yang tersimpan di dalamnya, catatan pembelian, dan catatan fitur AI (bagian 5 dan 9), kami tidak menyimpan
     data tentangmu di server, jadi sebagian besar hak dapat kamu jalankan sendiri saat itu juga:</p>
     <ul>
-      <li><strong>Melihat data:</strong> semuanya ada di HP-mu. Pakai ekspor cadangan untuk
+      <li><strong>Melihat data:</strong> data belajarmu ada di HP-mu, dan salinan di akunmu berisi hal yang sama. Pakai ekspor cadangan untuk
       membacanya dalam bentuk berkas.</li>
       <li><strong>Menghapus data:</strong> uninstall aplikasi &mdash; seluruh data lokal ikut
-      terhapus. Akun papan peringkat dihapus terpisah (bagian 11, Cara 3).</li>
+      terhapus. Akun TokuGo dan progres yang tersimpan di dalamnya dihapus terpisah (bagian 11, Cara 3).</li>
       <li><strong>Menolak iklan personalisasi:</strong> lihat bagian 7.</li>
       <li>Bila kamu berada di wilayah dengan undang-undang perlindungan data, misalnya GDPR di
       Uni Eropa dan Inggris, CCPA di California, atau UU PDP di Indonesia, kamu juga berhak
@@ -1093,8 +1207,9 @@
 
     <h2 id="hapus-data">11. Menghapus datamu</h2>
     <p>Bagian ini berlaku untuk aplikasi Android <strong>TokuGo</strong> (<code>com.tokugo.app</code>)
-    di Google Play. Ada tiga cara. Cara pertama sudah cukup untuk hampir semua orang; kalau kamu pernah masuk akun TokuGo (papan peringkat atau fitur AI), pakai juga Cara 3, karena menghapus
-    aplikasi tidak menghapus akunnya.</p>
+    di Google Play. Ada tiga cara. Cara pertama sudah cukup untuk hampir semua orang; kalau kamu pernah masuk akun
+    TokuGo (progres tersimpan, papan peringkat, atau fitur AI), pakai juga Cara 3, karena menghapus aplikasi tidak menghapus akun
+    dan progres yang tersimpan di dalamnya.</p>
 
     <h3>Cara 1 &mdash; hapus sendiri, seketika</h3>
     <ol>
@@ -1144,8 +1259,12 @@
     kamu pakai untuk akun TokuGo, dengan subjek <strong>Hapus akun TokuGo</strong>, dan sebutkan
     nama panggilanmu. Kami menghapusnya paling lambat <strong>30 hari</strong> dan membalas emailmu.
     Petunjuk yang sama ada di <a href="https://tokugo.my.id/hapus-akun/">tokugo.my.id/hapus-akun</a>.</p>
-    <p>Yang dihapus: akun Firebase Authentication (alamat email dan ID akun), nama panggilan, avatar, bio,
-    XP dan angka profil di papan, dan laporan nama yang pernah kamu kirim. XP di HP-mu dan cadangan Google Drive-mu tidak ikut terhapus.
+    <p><strong>Hanya progres yang tersimpan, bukan akunnya:</strong> buka Cadangkan Data &rarr; Hapus Semua Data, lalu centang
+    &ldquo;Hapus juga salinan di akunku&rdquo;. Progres di HP itu ikut terhapus, jadi ekspor dulu berkas cadangan kalau masih ingin
+    menyimpannya. Bisa juga diminta lewat email.</p>
+    <p>Yang dihapus: akun Firebase Authentication (alamat email dan ID akun), salinan progresmu di server termasuk salinan
+    sebelumnya dan ringkasannya, nama panggilan, avatar, bio,
+    XP, skor game, dan angka profil di papan, dan laporan nama yang pernah kamu kirim. Progres di HP-mu dan cadangan Google Drive-mu tidak ikut terhapus.
     Yang tetap disimpan: ID akun dengan jumlah Kredit AI terpakai, dan riwayat pembelian di Google Play dan RevenueCat
     (bagian 9). Premium yang sudah kamu beli tetap milikmu lewat akun Google Play-mu.</p>
 
@@ -1153,7 +1272,7 @@
     <ul>
       <li><strong>Di HP-mu:</strong> tidak ada retensi tambahan sama sekali. Data hilang seketika
       saat aplikasi dihapus.</li>
-      <li><strong>Di sisi kami:</strong> data papan peringkat hilang saat akunnya dihapus; yang tersisa hanya yang disebut di
+      <li><strong>Di sisi kami:</strong> data papan peringkat dan progres tersimpan hilang saat akunnya dihapus; yang tersisa hanya yang disebut di
       bagian 9 (jumlah Kredit AI terpakai, catatan pemantauan fitur AI, dan riwayat pembelian).</li>
       <li><strong>Di layanan Google:</strong> mengikuti masa retensi yang berlaku untuk tiap
       layanan, lalu dihapus atau disimpan hanya dalam bentuk agregat yang tidak dapat dikaitkan
@@ -1164,16 +1283,16 @@
     <h2>12. Pemrosesan lintas negara</h2>
     <p>Layanan Google dan RevenueCat memproses data di pusat data yang tersebar di berbagai negara, termasuk
     Amerika Serikat. Dengan memakai aplikasi ini kamu memahami bahwa data teknis tersebut dapat
-    diproses di luar negara tempat tinggalmu. Data papan peringkat dan jumlah Kredit AI terpakai di Cloud Firestore disimpan di
+    diproses di luar negara tempat tinggalmu. Progres yang tersimpan di akunmu, data papan peringkat, dan jumlah Kredit AI terpakai di Cloud Firestore disimpan di
     pusat data Google di Jakarta, Indonesia; Firebase Authentication diproses Google di berbagai
     negara.</p>
 
     <h2>13. Keamanan</h2>
     <p>Catatan belajarmu berada di penyimpanan pribadi aplikasi yang dilindungi sistem Android
-    dan tidak dapat dibaca aplikasi lain. Selain yang kamu kirim lewat fitur AI, data belajar tidak dikirim ke server kami (cadangan Google Drive masuk ke akun
-    Google-mu sendiri). Papan peringkat hanya menyimpan nama
-    panggilan, avatar, dan XP; aturan keamanan Firebase membuat hanya pemilik akun yang bisa
-    mengubah datanya, dan semua pengiriman memakai sambungan terenkripsi.</p>
+    dan tidak dapat dibaca aplikasi lain. Data belajar sampai ke server kami hanya kalau kamu menyimpan progres di akunmu atau
+    memakai fitur AI (cadangan Google Drive masuk ke akun Google-mu sendiri). Aturan keamanan Firebase membuat hanya pemilik akun yang
+    bisa membaca, mengubah, dan menghapus progres tersimpannya, dan hanya pemilik akun yang bisa mengubah data papan peringkatnya;
+    semua pengiriman memakai sambungan terenkripsi.</p>
 
     <h2>14. Perubahan kebijakan</h2>
     <p>Bila kebijakan ini berubah, tanggal "Berlaku sejak" di bagian atas akan diperbarui dan
