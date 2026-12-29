@@ -198,13 +198,13 @@
   <main lang="en">
     <header>
       <h1>TokuGo Privacy Policy</h1>
-      <p class="stamp">Effective 27 December 2026 &middot; Version 3.7 &middot; Developer: Amdigra Creative Dev</p>
+      <p class="stamp">Effective 30 December 2026 &middot; Version 3.8 &middot; Developer: Amdigra Creative Dev</p>
     </header>
 
     <div class="tldr">
       <p><strong>In short.</strong> TokuGo works fully without an account and never asks for your
       phone number. Your study records are kept on your own phone; a copy
-      goes to the TokuGo server only if you sign in and let TokuGo save it to your account.
+      goes to the TokuGo server only while you are signed in, and you can turn that off at any time.
       The only things that leave your phone without you asking are technical data belonging to the
       services we use to show ads, measure app usage and the results of TokuGo's own ads, handle
       purchases, and receive crash reports. Five exceptions you choose yourself: if you save your progress to your TokuGo account, a copy of your
@@ -288,9 +288,10 @@
     <strong>you</strong> choose yourself through the Android file picker. The app never uploads it
     anywhere; the file is entirely yours. Since 17 November 2026 the backup file is encrypted so it
     cannot be changed in a text editor; older JSON backups can still be restored.</p>
-    <p><strong>Your TokuGo account.</strong> If you sign in with Google and let TokuGo save your progress, a copy is kept in
+    <p><strong>Your TokuGo account.</strong> If you sign in with Google, a copy of your progress is kept automatically in
     your account on the TokuGo server (Google Firebase) and updated after you study, so that you can continue on a new phone.
-    If you were already signed in before this feature existed, nothing is sent until you tap &ldquo;Save my progress&rdquo;. The
+    If you signed in with an earlier version of the app, this starts when you open a version that has it (3.2 or later). If you are not signed in,
+    nothing is sent. The
     Auto-save switch on the Back up data screen stops it at any time. Details are in section 5.</p>
     <p><strong>Google Drive backup.</strong> This is optional and off unless you turn it on. If you turn it on, or tap a Google
     Drive button on the Back up data screen, your progress is saved to your own Google Drive. After that, TokuGo also backs it up automatically once a day whenever
@@ -436,7 +437,7 @@
     <div class="svc" id="account-progress">
       <h3>Progress saved to your TokuGo account (optional): Firebase Authentication &amp; Cloud Firestore</h3>
       <p><span class="label">Purpose</span> Keeping a copy of your study progress so that it is not lost and can be
-      restored on another phone. It runs only if you sign in with Google and let TokuGo save your progress. You can use it without
+      restored on another phone. It runs automatically while you are signed in with Google, until you turn off the Auto-save switch. You can use it without
       joining the leaderboard (&ldquo;Just save my progress&rdquo;): then no nickname is created and you do not appear on it.</p>
       <p><span class="label">Data</span> Firebase Authentication receives your Google account identity (name, email address, profile
       photo address and account ID). Cloud Firestore (a Google data centre in Jakarta) stores, under your account ID:</p>
@@ -765,13 +766,13 @@
   <main lang="id">
     <header>
       <h1>Kebijakan Privasi TokuGo</h1>
-      <p class="stamp">Berlaku sejak 27 Desember 2026 &middot; Versi 3.7 &middot; Pengembang: Amdigra Creative Dev</p>
+      <p class="stamp">Berlaku sejak 30 Desember 2026 &middot; Versi 3.8 &middot; Pengembang: Amdigra Creative Dev</p>
     </header>
 
     <div class="tldr">
       <p><strong>Ringkasnya.</strong> TokuGo bisa dipakai penuh tanpa akun dan tidak pernah
       meminta nomor teleponmu. Catatan belajarmu disimpan di dalam HP-mu sendiri; salinannya
-      masuk ke server TokuGo hanya kalau kamu masuk akun dan membiarkan TokuGo menyimpannya. Yang keluar dari HP tanpa kamu minta
+      masuk ke server TokuGo hanya selama kamu masuk akun, dan bisa kamu matikan kapan saja. Yang keluar dari HP tanpa kamu minta
       hanyalah data teknis milik layanan yang kami pakai untuk menampilkan iklan, mengukur pemakaian
       aplikasi dan hasil iklan TokuGo, mengurus pembelian, dan menerima laporan kerusakan. Lima
       pengecualian yang kamu pilih sendiri: kalau kamu menyimpan progres di akun TokuGo, salinan progres belajarmu disimpan di Google
@@ -857,9 +858,10 @@
     mengunggahnya ke mana pun; berkas itu sepenuhnya milikmu. Sejak 17 November 2026 isi berkas
     cadangan dienkripsi supaya tidak bisa diubah dengan penyunting teks; berkas cadangan JSON lama
     tetap bisa dipulihkan.</p>
-    <p><strong>Akun TokuGo.</strong> Kalau kamu masuk dengan Google dan membiarkan TokuGo menyimpan progresmu, salinannya ada
+    <p><strong>Akun TokuGo.</strong> Kalau kamu masuk dengan Google, salinan progresmu tersimpan otomatis
     di akunmu di server TokuGo (Google Firebase) dan diperbarui sesudah kamu belajar, supaya bisa dilanjutkan di HP baru. Kalau
-    kamu sudah masuk akun sebelum fitur ini ada, tidak ada yang dikirim sampai kamu mengetuk &ldquo;Simpan progresku&rdquo;. Saklar
+    kamu masuk akun lewat versi aplikasi yang lama, ini dimulai saat kamu membuka versi yang memilikinya (3.2 atau lebih baru). Kalau
+    kamu tidak masuk akun, tidak ada yang dikirim. Saklar
     Simpan otomatis di layar Cadangkan Data menghentikannya kapan saja. Rinciannya di bagian 5.</p>
     <p><strong>Cadangan Google Drive.</strong> Ini pilihan, dan mati selama tidak kamu nyalakan. Kalau kamu menyalakannya atau
     mengetuk tombol Google Drive di layar Cadangkan Data, progresmu disimpan ke Google Drive-mu sendiri. Sesudah itu TokuGo juga mencadangkannya otomatis sekali sehari
@@ -1006,7 +1008,7 @@
     <div class="svc" id="progres-akun">
       <h3>Progres tersimpan di akun TokuGo (pilihan): Firebase Authentication &amp; Cloud Firestore</h3>
       <p><span class="label">Untuk</span> Menyimpan salinan progres belajarmu supaya tidak hilang dan bisa dipulihkan di HP lain.
-      Hanya berjalan kalau kamu masuk dengan Google dan membiarkan TokuGo menyimpan progresmu. Kamu bisa memakainya tanpa ikut
+      Berjalan otomatis selama kamu masuk dengan Google, sampai kamu mematikan saklar Simpan otomatis. Kamu bisa memakainya tanpa ikut
       papan peringkat (&ldquo;Simpan progres saja&rdquo;): tidak ada nama panggilan yang dibuat dan kamu tidak tampil di papan.</p>
       <p><span class="label">Data</span> Firebase Authentication menerima identitas akun Google-mu (nama, alamat email, alamat foto
       profil, dan ID akun). Cloud Firestore (pusat data Google di Jakarta) menyimpan, di bawah ID akunmu:</p>
