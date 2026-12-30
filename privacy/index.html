@@ -198,7 +198,7 @@
   <main lang="en">
     <header>
       <h1>TokuGo Privacy Policy</h1>
-      <p class="stamp">Effective 30 December 2026 &middot; Version 3.8 &middot; Developer: Amdigra Creative Dev</p>
+      <p class="stamp">Effective 30 December 2026 &middot; Version 3.9 &middot; Developer: Amdigra Creative Dev</p>
     </header>
 
     <div class="tldr">
@@ -533,14 +533,16 @@
       determine the install source, for example an ad campaign. In versions with the TokuGo Partner program, the app
       also reads it once after installing to see whether you came through a partner's link (a code such as
       <code>aff=ABC01</code>), so that the partner can earn a commission if you buy Premium. A partner code can also be
-      entered by hand in Settings within 7 days of installing.</p>
+      entered by hand, in Settings or on the Premium page, before your first Premium payment.</p>
       <p><span class="label">Data</span> The partner code is stored on your phone and sent to RevenueCat as an attribute of
-      your purchase record (see above). The app also sends the code and a random install number, not linked to your
-      account, to TokuGo's server (Google Cloud Functions and Cloud Firestore) to count installs. When you buy, RevenueCat
-      notifies that server, which keeps the product, price, currency, date, transaction number and your purchase user
-      identifier together with the partner code, to calculate the commission. <strong>The partner never sees your name,
-      email, account or study records</strong>; partners see only the date, product, status and commission amount. If you
-      did not install through a partner link and enter no code, nothing is sent for this.</p>
+      your purchase record (see above). The app also sends the code and a random install number to TokuGo's server
+      (Google Cloud Functions and Cloud Firestore) to record the install. That number is not an account ID or an
+      advertising ID; it is also kept with your purchase record, so that your install can be marked as Premium if you buy.
+      When you buy, RevenueCat notifies that server, which keeps the product, price, currency, date, transaction number and
+      your purchase user identifier together with the partner code, to calculate the commission. <strong>The partner never
+      sees your name, email, account or study records.</strong> For each install, partners see only the date, whether it came
+      from a link or a code, and whether it has become Premium; for each payment, only the date, product, price, status and
+      commission amount. If you did not install through a partner link and enter no code, nothing is sent for this.</p>
     </div>
 
     <div class="svc">
@@ -638,7 +640,7 @@
     that free credits cannot be claimed repeatedly. They contain only a random identifier and one number.</p>
     <p><strong>RevenueCat:</strong> purchase history is kept for as long as needed to handle entitlements, refunds and
     legal obligations.</p>
-    <p><strong>Partner links:</strong> install counts and the purchase records linked to a partner code are kept for as long
+    <p><strong>Partner links:</strong> install records and the purchase records linked to a partner code are kept for as long
     as needed to calculate and pay commissions and to keep payment records.</p>
 
     <h2>10. Your rights</h2>
@@ -766,7 +768,7 @@
   <main lang="id">
     <header>
       <h1>Kebijakan Privasi TokuGo</h1>
-      <p class="stamp">Berlaku sejak 30 Desember 2026 &middot; Versi 3.8 &middot; Pengembang: Amdigra Creative Dev</p>
+      <p class="stamp">Berlaku sejak 30 Desember 2026 &middot; Versi 3.9 &middot; Pengembang: Amdigra Creative Dev</p>
     </header>
 
     <div class="tldr">
@@ -1108,14 +1110,16 @@
       mengetahui sumber pemasangan, misalnya dari kampanye iklan. Di versi yang memuat program Mitra TokuGo, aplikasi juga
       membacanya sekali sesudah dipasang untuk melihat apakah kamu datang lewat link seorang mitra (kode seperti
       <code>aff=ABC01</code>), supaya mitra itu mendapat komisi kalau kamu membeli Premium. Kode mitra juga bisa dimasukkan
-      sendiri di Pengaturan dalam 7 hari sesudah memasang.</p>
+      sendiri di Pengaturan atau di halaman Premium, selama kamu belum pernah membayar Premium.</p>
       <p><span class="label">Data</span> Kode mitra disimpan di HP-mu dan dikirim ke RevenueCat sebagai keterangan catatan
-      pembelianmu (lihat di atas). Aplikasi juga mengirim kode itu dan nomor pemasangan acak, yang tidak terhubung dengan
-      akunmu, ke server TokuGo (Google Cloud Functions dan Cloud Firestore) untuk menghitung jumlah instal. Saat kamu
-      membeli, RevenueCat memberi tahu server itu, yang menyimpan produk, harga, mata uang, tanggal, nomor transaksi, dan
-      pengenal pengguna pembelianmu bersama kode mitra, untuk menghitung komisi. <strong>Mitra tidak pernah melihat nama,
-      email, akun, atau data belajarmu</strong>; mitra hanya melihat tanggal, produk, status, dan besar komisi. Kalau kamu
-      tidak memasang lewat link mitra dan tidak memasukkan kode, tidak ada yang dikirim untuk ini.</p>
+      pembelianmu (lihat di atas). Aplikasi juga mengirim kode itu dan nomor pemasangan acak ke server TokuGo (Google Cloud
+      Functions dan Cloud Firestore) untuk mencatat instal. Nomor itu bukan ID akun atau ID iklan, dan ikut disimpan di
+      catatan pembelianmu supaya instalmu bisa ditandai sudah Premium kalau kamu membeli. Saat kamu membeli, RevenueCat
+      memberi tahu server itu, yang menyimpan produk, harga, mata uang, tanggal, nomor transaksi, dan pengenal pengguna
+      pembelianmu bersama kode mitra, untuk menghitung komisi. <strong>Mitra tidak pernah melihat nama, email, akun, atau
+      data belajarmu.</strong> Untuk tiap instal, mitra hanya melihat tanggalnya, lewat link atau kode, dan sudah Premium atau
+      belum; untuk tiap pembayaran, hanya tanggal, produk, harga, status, dan besar komisi. Kalau kamu tidak memasang lewat
+      link mitra dan tidak memasukkan kode, tidak ada yang dikirim untuk ini.</p>
     </div>
 
     <div class="svc">
@@ -1214,7 +1218,7 @@
     gratis tidak bisa diambil berulang kali. Isinya hanya pengenal acak dan satu angka.</p>
     <p><strong>RevenueCat:</strong> riwayat pembelian disimpan selama diperlukan untuk mengurus hak, pengembalian
     dana, dan kewajiban hukum.</p>
-    <p><strong>Link mitra:</strong> jumlah instal dan catatan pembelian yang terhubung dengan kode mitra disimpan selama
+    <p><strong>Link mitra:</strong> catatan instal dan catatan pembelian yang terhubung dengan kode mitra disimpan selama
     diperlukan untuk menghitung dan membayar komisi serta menyimpan catatan pembayaran.</p>
 
     <h2>10. Hak kamu</h2>
