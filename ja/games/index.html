@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本語ゲーム：今日のことば当て、ことばの雨、しりとり、漢字合体</title>
+<meta name="description" content="TokuGo アプリの 4 つの日本語ゲーム。今日の単語を当て、落ちてくる単語をとらえ、キツネとしりとりをし、部品から漢字を組み立てます。学んだ単語と漢字を使い、ゲームごとにスコアボードがあります。">
+
+<!--
+  DIHASILKAN MESIN oleh docs/situs/bangun.py dari docs/situs/sumber/subhalaman.html (+ kepala.html,
+  kaki.html) dan docs/situs/sumber/teks/ja.json. Jangan disunting di sini: perubahan akan tertimpa.
+-->
+<link rel="canonical" href="https://tokugo.my.id/ja/games/">
+<link rel="alternate" hreflang="id" href="https://tokugo.my.id/id/game/">
+<link rel="alternate" hreflang="en" href="https://tokugo.my.id/en/games/">
+<link rel="alternate" hreflang="vi" href="https://tokugo.my.id/vi/games/">
+<link rel="alternate" hreflang="ne" href="https://tokugo.my.id/ne/games/">
+<link rel="alternate" hreflang="my" href="https://tokugo.my.id/my/games/">
+<link rel="alternate" hreflang="tl" href="https://tokugo.my.id/fil/games/">
+<link rel="alternate" hreflang="th" href="https://tokugo.my.id/th/games/">
+<link rel="alternate" hreflang="km" href="https://tokugo.my.id/km/games/">
+<link rel="alternate" hreflang="mn" href="https://tokugo.my.id/mn/games/">
+<link rel="alternate" hreflang="si" href="https://tokugo.my.id/si/games/">
+<link rel="alternate" hreflang="bn" href="https://tokugo.my.id/bn/games/">
+<link rel="alternate" hreflang="hi" href="https://tokugo.my.id/hi/games/">
+<link rel="alternate" hreflang="zh-CN" href="https://tokugo.my.id/zh/games/">
+<link rel="alternate" hreflang="zh-TW" href="https://tokugo.my.id/zh-tw/games/">
+<link rel="alternate" hreflang="zh-HK" href="https://tokugo.my.id/zh-hk/games/">
+<link rel="alternate" hreflang="ko" href="https://tokugo.my.id/ko/games/">
+<link rel="alternate" hreflang="ja" href="https://tokugo.my.id/ja/games/">
+<link rel="alternate" hreflang="x-default" href="https://tokugo.my.id/en/games/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="TokuGo">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://tokugo.my.id/ja/games/">
+<meta property="og:title" content="日本語ゲーム：今日のことば当て、ことばの雨、しりとり、漢字合体">
+<meta property="og:description" content="TokuGo アプリの 4 つの日本語ゲーム。今日の単語を当て、落ちてくる単語をとらえ、キツネとしりとりをし、部品から漢字を組み立てます。学んだ単語と漢字を使い、ゲームごとにスコアボードがあります。">
+<meta property="og:image" content="https://tokugo.my.id/aset/sampul-ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="theme-color" content="#B0462E">
+<link rel="icon" type="image/png" sizes="32x32" href="../../aset/ikon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../aset/ikon-192.png">
+<link rel="apple-touch-icon" href="../../aset/ikon-192.png">
+<link rel="preload" href="../../aset/font/sourcesans3-latin.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../../aset/situs.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://tokugo.my.id/ja/games/",
+      "url": "https://tokugo.my.id/ja/games/",
+      "name": "日本語ゲーム：今日のことば当て、ことばの雨、しりとり、漢字合体",
+      "description": "TokuGo アプリの 4 つの日本語ゲーム。今日の単語を当て、落ちてくる単語をとらえ、キツネとしりとりをし、部品から漢字を組み立てます。学んだ単語と漢字を使い、ゲームごとにスコアボードがあります。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://tokugo.my.id/#situs"
+      },
+      "about": {
+        "@id": "https://tokugo.my.id/#aplikasi"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TokuGo",
+          "item": "https://tokugo.my.id/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ゲーム",
+          "item": "https://tokugo.my.id/ja/games/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+
+<body>
+<a class="lompat" href="#isi">本文へスキップ</a>
+<header class="kepala">
+  <div class="wadah">
+    <a class="merek" href="../" aria-label="TokuGo">
+      <img src="../../aset/ikon-96.png" width="32" height="32" alt="">
+      TokuGo
+    </a>
+    <nav class="navigasi" aria-label="機能">
+      <ul class="menu-besar">
+          <li><a href="../vocabulary/">単語</a></li>
+          <li><a href="../kanji/">漢字</a></li>
+          <li><a href="../grammar/">文法</a></li>
+          <li><a href="../exam-practice/">模擬試験</a></li>
+          <li><a href="../life-in-japan/">日本の暮らし</a></li>
+          <li><a href="../games/" aria-current="page">ゲーム</a></li>
+          <li><a href="../faq/">よくある質問</a></li>
+      </ul>
+      <details class="menu-kecil">
+        <summary aria-label="メニュー"><span class="garis-tiga" aria-hidden="true"></span>メニュー</summary>
+        <ul>
+          <li><a href="../vocabulary/">単語</a></li>
+          <li><a href="../kanji/">漢字</a></li>
+          <li><a href="../grammar/">文法</a></li>
+          <li><a href="../exam-practice/">模擬試験</a></li>
+          <li><a href="../hiragana-katakana/">ひらがな・カタカナ</a></li>
+          <li><a href="../life-in-japan/">日本の暮らし</a></li>
+          <li><a href="../listen-speak-write/">聞く・話す・書く</a></li>
+          <li><a href="../games/" aria-current="page">ゲーム</a></li>
+          <li><a href="../toku-sensei/">Toku-sensei</a></li>
+          <li><a href="../faq/">よくある質問</a></li>
+        </ul>
+      </details>
+      <details class="bahasa">
+        <summary aria-label="言語を選択"><span class="bendera" aria-hidden="true">🇯🇵</span><span class="kode">JA</span></summary>
+        <ul>
+          <li><a href="../../id/" lang="id" hreflang="id" data-bahasa="id"><span class="bendera" aria-hidden="true">🇮🇩</span>Bahasa Indonesia</a></li>
+          <li><a href="../../" lang="en" hreflang="en" data-bahasa="en"><span class="bendera" aria-hidden="true">🇬🇧</span>English</a></li>
+          <li><a href="../../vi/" lang="vi" hreflang="vi" data-bahasa="vi"><span class="bendera" aria-hidden="true">🇻🇳</span>Tiếng Việt</a></li>
+          <li><a href="../../ne/" lang="ne" hreflang="ne" data-bahasa="ne"><span class="bendera" aria-hidden="true">🇳🇵</span>नेपाली</a></li>
+          <li><a href="../../my/" lang="my" hreflang="my" data-bahasa="my"><span class="bendera" aria-hidden="true">🇲🇲</span>မြန်မာဘာသာ</a></li>
+          <li><a href="../../fil/" lang="fil" hreflang="tl" data-bahasa="fil"><span class="bendera" aria-hidden="true">🇵🇭</span>Filipino</a></li>
+          <li><a href="../../th/" lang="th" hreflang="th" data-bahasa="th"><span class="bendera" aria-hidden="true">🇹🇭</span>ไทย</a></li>
+          <li><a href="../../km/" lang="km" hreflang="km" data-bahasa="km"><span class="bendera" aria-hidden="true">🇰🇭</span>ខ្មែរ</a></li>
+          <li><a href="../../mn/" lang="mn" hreflang="mn" data-bahasa="mn"><span class="bendera" aria-hidden="true">🇲🇳</span>Монгол</a></li>
+          <li><a href="../../si/" lang="si" hreflang="si" data-bahasa="si"><span class="bendera" aria-hidden="true">🇱🇰</span>සිංහල</a></li>
+          <li><a href="../../bn/" lang="bn" hreflang="bn" data-bahasa="bn"><span class="bendera" aria-hidden="true">🇧🇩</span>বাংলা</a></li>
+          <li><a href="../../hi/" lang="hi" hreflang="hi" data-bahasa="hi"><span class="bendera" aria-hidden="true">🇮🇳</span>हिन्दी</a></li>
+          <li><a href="../../zh/" lang="zh-CN" hreflang="zh-CN" data-bahasa="zh"><span class="bendera" aria-hidden="true">🇨🇳</span>简体中文</a></li>
+          <li><a href="../../zh-tw/" lang="zh-TW" hreflang="zh-TW" data-bahasa="zh-tw"><span class="bendera" aria-hidden="true">🇹🇼</span>繁體中文（台灣）</a></li>
+          <li><a href="../../zh-hk/" lang="zh-HK" hreflang="zh-HK" data-bahasa="zh-hk"><span class="bendera" aria-hidden="true">🇭🇰</span>繁體中文（香港）</a></li>
+          <li><a href="../../ko/" lang="ko" hreflang="ko" data-bahasa="ko"><span class="bendera" aria-hidden="true">🇰🇷</span>한국어</a></li>
+          <li><a href="../../ja/" lang="ja" hreflang="ja" data-bahasa="ja" aria-current="true"><span class="bendera" aria-hidden="true">🇯🇵</span>日本語</a></li>
+        </ul>
+      </details>
+    </nav>
+  </div>
+</header>
+<script>
+/* Menu lebar yang tidak muat (bahasa berlabel panjang) diganti menu ringkas, di lebar layar berapa pun. */
+(function () {
+  var akar = document.documentElement, nav = document.querySelector('.navigasi');
+  function ukur() {
+    akar.classList.remove('menu-ringkas');
+    if (nav.scrollWidth > nav.clientWidth + 1) akar.classList.add('menu-ringkas');
+  }
+  ukur();
+  window.addEventListener('resize', ukur);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(ukur);
+})();
+</script>
+
+<div class="malam pembuka-latar">
+  <div class="wadah">
+    <div class="pembuka pembuka-sub">
+      <div class="teks">
+        <nav class="remah" aria-label="機能">
+          <a href="../">ホーム</a><span aria-hidden="true">&rsaquo;</span><span>ゲーム</span>
+        </nav>
+        <h1><b>遊びながら</b>日本語を学ぶ</h1>
+        <div class="garis-koral"></div>
+        <p class="pengantar">ホーム画面にある、休憩にもなって力もつく 4 つのゲームです。学んでいるかな、単語、漢字を使い、好きなだけ遊べます。</p>
+        <div class="aksi">
+          <a class="lencana-play" href="https://play.google.com/store/apps/details?id=com.tokugo.app" rel="noopener"><img src="../../aset/lencana/ja.png" width="564" height="168" alt="Google Play で手に入れよう"></a>
+        </div>
+        <p class="catatan">無料で始められます &middot; アカウント不要 &middot; 表示言語 17 &middot; Android 7.0 以上</p>
+      </div>
+      <div class="panggung panggung-sub"><figure class="layar hp"><div class="bingkai"><img src="../../aset/layar/ja/game-hujan.webp" width="720" height="1600" fetchpriority="high" alt="言葉の雨: 意味が合う単語を、地面に落ちる前にタップ。ライフは3つ、だんだん速くなる。"></div></figure></div>
+    </div>
+  </div>
+</div>
+
+<main id="isi">
+  <section class="bagian artikel">
+    <div class="wadah">
+      <div class="artikel-isi"><h2>今日の一語</h2><p>ひらがな4文字で書く日本語の言葉を、6回以内に当てましょう。全員に同じ言葉で、毎日ジャカルタ時間0時に新しくなります。</p><ul class="butir"><li><b>正解。</b> 文字があり、位置も合っています。</li><li><b>別の位置。</b> 文字を動かしましょう。</li><li><b>なし。</b> もう使わないで。</li></ul></div>
+      <div class="artikel-layar geser"><figure class="layar"><div class="bingkai"><img src="../../aset/layar/ja/game-tebak.webp" width="720" height="1600" loading="lazy" decoding="async" alt="今日の一語: 1日1語、全員共通。6回以内で読み方を当てよう。"></div></figure></div>
+    </div>
+  </section>
+  <section class="bagian artikel balik">
+    <div class="wadah">
+      <div class="artikel-isi"><h2>言葉の雨</h2><p>日本語の言葉が3つのレーンを落ちてきます。探す意味は下のカードに書いてあります。地面に着く前に合うものをタップしましょう。</p><p>正解 = 10点 × コンボ（5連続から×2、10から×3、20から×4）。タップを間違えるか言葉を見逃すとライフが1つ減り、コンボは0に戻ります。ライフは3つです。</p><p>10問正解するたびに落ちる速さが上がります。かなモード：ローマ字に合うかなをタップ。漢字モード：その意味の漢字をタップ。出題はすべて覚えたかな・単語・漢字から（8以上）。見逃したものは次のゲームで先に出ます。</p></div>
+      <div class="artikel-layar geser"><figure class="layar"><div class="bingkai"><img src="../../aset/layar/ja/game-hujan-gelap.webp" width="720" height="1600" loading="lazy" decoding="async" alt="言葉の雨"></div></figure></div>
+    </div>
+  </section>
+  <section class="bagian artikel">
+    <div class="wadah">
+      <div class="artikel-isi"><h2>しりとり</h2><p>キツネと交代で言葉をつなぎます。次の言葉は前の言葉の最後の文字で始めます（とけい → いえ → えき）。小さい文字は大きい文字として読み（しゃ → や）、ーは前の文字の母音を使います（コーヒー → い）。</p><p>「ん」で終わる言葉を選ぶとすぐ負け。このしりとりで使った言葉は使えません。間違えるか時間切れになると、2つのライフが1つ減ります。つながりはそのままです。</p><p>1語 = 10点 + 残り秒数。キツネが言葉を見つけられなければあなたの勝ちで、50点追加。</p><p>やさしい：カード4枚、12秒。ふつう：カード4枚、8秒。むずかしい：自分で入力、20秒。゛゜で小さい文字も作れます（つ → っ、や → ゃ）。ーは「わ」の行にあります。ヒント（1回のゲームで2回）は間違いのカードを1枚うすくします。</p></div>
+      <div class="artikel-layar geser"><figure class="layar"><div class="bingkai"><img src="../../aset/layar/ja/game-shiritori.webp" width="720" height="1600" loading="lazy" decoding="async" alt="しりとり: コンピューターと言葉をつなごう。"></div></figure></div>
+    </div>
+  </section>
+  <section class="bagian artikel balik">
+    <div class="wadah">
+      <div class="artikel-isi"><h2>漢字合体</h2><p>漢字ごとに意味と読みが出ます。その漢字を組み立てるパーツをタップします（亻 + 木 = 休）。パーツ1つに枠1つです。パーツが合っていれば合体して、覚えるための1行が出ます。枠が埋まっても違っていればミス1回になり、枠は空になります。</p><p>1ステージは漢字タブの順で8字。星3 = ミスもヒントもなし、星2 = ミス2回とヒント1回まで、星1 = クリア。ヒント（1ステージ3回）はパーツを1つ入れてくれます。</p><p>漢字タブでステージの漢字をすべて学習すると、そのステージが開きます。間違えた漢字は次回先に出ます。漢字の復習予定は変わりません。</p></div>
+      <div class="artikel-layar geser"><figure class="layar"><div class="bingkai"><img src="../../aset/layar/ja/game-gabung.webp" width="720" height="1600" loading="lazy" decoding="async" alt="漢字合体: 部品を組み合わせて漢字を作ろう。ステージごとに進む。"></div></figure></div>
+    </div>
+  </section>
+  <section class="bagian artikel">
+    <div class="wadah">
+      <div class="artikel-isi"><h2>ゲームごとのスコア、記録、スコアボード</h2><p>ミニクイズと違い、ゲームにはスコア、記録、ゲームごとのスコアボードがあります。何回でも遊べます（今日の一語は1日1語）。ゲームのXPは1日最大100で、言葉の段階や予定は変わりません。</p><p>4 つのゲームはすべて無料です。「漢字合体」は N5 のステージがだれでも遊べ、N4〜N1 のステージはプレミアムに含まれます。</p></div>
+      <div class="artikel-layar geser"><figure class="layar"><div class="bingkai"><img src="../../aset/layar/ja/papan.webp" width="720" height="1600" loading="lazy" decoding="async" alt="ランキング: XP、単語、漢字それぞれのランキング"></div></figure></div>
+    </div>
+  </section>
+
+  <section class="bagian" id="terkait">
+    <div class="wadah">
+      <h2>Related features</h2>
+      <div class="terkait">
+        <a class="kartu kartu-tautan" href="../vocabulary/"><b>単語</b><span>N5 から N1 までの日本語の単語 38,085 語を 95 のトピックに分け、必要なものから学べるようにしました。どの単語にも読み、ローマ字、意味、構成する漢字があり、どのカードも自動で次の復習時期が決まります。</span></a>
+        <a class="kartu kartu-tautan" href="../kanji/"><b>漢字</b><span>各レベルの漢字を約 25 字ずつのセットに分け、日本の小学生が習う順番に並べています。どの漢字にも、意味、ローマ字つきの読み、筆順の図、例語があり、セットごとにカードとクイズがあります。</span></a>
+        <a class="kartu kartu-tautan" href="../life-in-japan/"><b>日本の暮らし</b><span>言葉、文化、日常生活についての気軽な短い読み物です。これから日本で暮らす人、働く人のために書かれていて、その場面で実際に見聞きする日本語が身につきます。</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="malam">
+  <div class="wadah">
+    <div class="penutup">
+      <h2>日本で働く準備ですか？ それとも <b>JLPT の受験</b>ですか？</h2>
+      <p>どちらも必要なものは同じです。しっかり身につく単語と、本番と同じ形式の練習です。</p>
+      <div class="aksi">
+        <a class="lencana-play" href="https://play.google.com/store/apps/details?id=com.tokugo.app" rel="noopener"><img src="../../aset/lencana/ja.png" width="564" height="168" alt="Google Play で手に入れよう"></a>
+      </div>
+      <p class="catatan">無料で始められ、アカウント不要。</p>
+    </div>
+    <div class="kaki-kolom">
+      <div>
+        <h3>機能</h3>
+        <ul>
+          <li><a href="../vocabulary/">単語</a></li>
+          <li><a href="../kanji/">漢字</a></li>
+          <li><a href="../grammar/">文法</a></li>
+          <li><a href="../exam-practice/">模擬試験</a></li>
+          <li><a href="../hiragana-katakana/">ひらがな・カタカナ</a></li>
+          <li><a href="../life-in-japan/">日本の暮らし</a></li>
+          <li><a href="../listen-speak-write/">聞く・話す・書く</a></li>
+          <li><a href="../games/">ゲーム</a></li>
+          <li><a href="../toku-sensei/">Toku-sensei</a></li>
+          <li><a href="../faq/">よくある質問</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>言語</h3>
+        <ul class="kaki-bahasa">
+          <li><a href="../../id/" lang="id" hreflang="id" data-bahasa="id">Bahasa Indonesia</a></li>
+          <li><a href="../../" lang="en" hreflang="en" data-bahasa="en">English</a></li>
+          <li><a href="../../vi/" lang="vi" hreflang="vi" data-bahasa="vi">Tiếng Việt</a></li>
+          <li><a href="../../ne/" lang="ne" hreflang="ne" data-bahasa="ne">नेपाली</a></li>
+          <li><a href="../../my/" lang="my" hreflang="my" data-bahasa="my">မြန်မာဘာသာ</a></li>
+          <li><a href="../../fil/" lang="fil" hreflang="tl" data-bahasa="fil">Filipino</a></li>
+          <li><a href="../../th/" lang="th" hreflang="th" data-bahasa="th">ไทย</a></li>
+          <li><a href="../../km/" lang="km" hreflang="km" data-bahasa="km">ខ្មែរ</a></li>
+          <li><a href="../../mn/" lang="mn" hreflang="mn" data-bahasa="mn">Монгол</a></li>
+          <li><a href="../../si/" lang="si" hreflang="si" data-bahasa="si">සිංහල</a></li>
+          <li><a href="../../bn/" lang="bn" hreflang="bn" data-bahasa="bn">বাংলা</a></li>
+          <li><a href="../../hi/" lang="hi" hreflang="hi" data-bahasa="hi">हिन्दी</a></li>
+          <li><a href="../../zh/" lang="zh-CN" hreflang="zh-CN" data-bahasa="zh">简体中文</a></li>
+          <li><a href="../../zh-tw/" lang="zh-TW" hreflang="zh-TW" data-bahasa="zh-tw">繁體中文（台灣）</a></li>
+          <li><a href="../../zh-hk/" lang="zh-HK" hreflang="zh-HK" data-bahasa="zh-hk">繁體中文（香港）</a></li>
+          <li><a href="../../ko/" lang="ko" hreflang="ko" data-bahasa="ko">한국어</a></li>
+          <li><a href="../../ja/" lang="ja" hreflang="ja" data-bahasa="ja">日本語</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>その他</h3>
+        <ul>
+          <li><a href="../../privacy/?lang=en">プライバシーポリシー</a></li>
+          <li><a href="../../terms/?lang=en">利用規約</a></li>
+          <li><a href="../../hapus-akun/?lang=en">アカウントを削除</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.tokugo.app" rel="noopener">Google Play</a></li>
+          <li><a href="mailto:amdigracrative@gmail.com">お問い合わせ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kaki">
+      <span>&copy; 2027 TokuGo</span>
+      <span class="sumber">単語と漢字：JMdict/KANJIDIC &copy; EDRDG（CC BY-SA 4.0）。筆順：KanjiVG（CC BY-SA 3.0）。部首の絵：Kanji alive（CC BY 4.0）。Google Play および Google Play ロゴは Google LLC の商標です。TokuGoは独立したアプリで、JFT-BasicとJLPTを実施する国際交流基金および日本国際教育支援協会（JEES）とは関係がなく、承認も受けていません。</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Halaman akar tidak lagi mengantar ke bahasa HP (17 Nov 2026), jadi pilihan bahasa tidak perlu diingat.
+  var pemilih = document.querySelector('.bahasa');
+  var menu = document.querySelector('.menu-kecil');
+  // Daftar bahasa dan menu menutup sendiri saat mengetuk di luarnya atau menekan Esc.
+  document.addEventListener('click', function (e) {
+    if (pemilih.open && !pemilih.contains(e.target)) pemilih.open = false;
+    if (menu && menu.open && !menu.contains(e.target)) menu.open = false;
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { pemilih.open = false; if (menu) menu.open = false; }
+  });
+  // Windows tidak punya gambar bendera di font emojinya dan menampilkan dua huruf kode
+  // negara. Kalau begitu benderanya disembunyikan; kode bahasa di sebelahnya sudah cukup.
+  try {
+    var k = document.createElement('canvas');
+    k.width = k.height = 24;
+    var c = k.getContext('2d');
+    c.font = '18px sans-serif';
+    c.textBaseline = 'top';
+    c.fillText('🇮🇩', 0, 2);
+    var d = c.getImageData(0, 0, 24, 24).data, berwarna = false;
+    for (var i = 0; i < d.length; i += 4) {
+      if (d[i + 3] > 40 && (Math.abs(d[i] - d[i + 1]) > 40 || Math.abs(d[i] - d[i + 2]) > 40)) { berwarna = true; break; }
+    }
+    if (!berwarna) document.documentElement.className += ' tanpa-bendera';
+  } catch (x) {}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trò chơi tiếng Nhật: đoán từ mỗi ngày, mưa từ vựng, shiritori, ghép kanji</title>
+<meta name="description" content="Bốn trò chơi tiếng Nhật trong ứng dụng TokuGo: đoán từ của ngày, bắt những từ đang rơi, chơi shiritori với chú cáo và ghép kanji từ các bộ phận. Trò chơi dùng từ và kanji bạn đã học, mỗi trò có bảng điểm riêng.">
+
+<!--
+  DIHASILKAN MESIN oleh docs/situs/bangun.py dari docs/situs/sumber/subhalaman.html (+ kepala.html,
+  kaki.html) dan docs/situs/sumber/teks/vi.json. Jangan disunting di sini: perubahan akan tertimpa.
+-->
+<link rel="canonical" href="https://tokugo.my.id/vi/games/">
+<link rel="alternate" hreflang="id" href="https://tokugo.my.id/id/game/">
+<link rel="alternate" hreflang="en" href="https://tokugo.my.id/en/games/">
+<link rel="alternate" hreflang="vi" href="https://tokugo.my.id/vi/games/">
+<link rel="alternate" hreflang="ne" href="https://tokugo.my.id/ne/games/">
+<link rel="alternate" hreflang="my" href="https://tokugo.my.id/my/games/">
+<link rel="alternate" hreflang="tl" href="https://tokugo.my.id/fil/games/">
+<link rel="alternate" hreflang="th" href="https://tokugo.my.id/th/games/">
+<link rel="alternate" hreflang="km" href="https://tokugo.my.id/km/games/">
+<link rel="alternate" hreflang="mn" href="https://tokugo.my.id/mn/games/">
+<link rel="alternate" hreflang="si" href="https://tokugo.my.id/si/games/">
+<link rel="alternate" hreflang="bn" href="https://tokugo.my.id/bn/games/">
+<link rel="alternate" hreflang="hi" href="https://tokugo.my.id/hi/games/">
+<link rel="alternate" hreflang="zh-CN" href="https://tokugo.my.id/zh/games/">
+<link rel="alternate" hreflang="zh-TW" href="https://tokugo.my.id/zh-tw/games/">
+<link rel="alternate" hreflang="zh-HK" href="https://tokugo.my.id/zh-hk/games/">
+<link rel="alternate" hreflang="ko" href="https://tokugo.my.id/ko/games/">
+<link rel="alternate" hreflang="ja" href="https://tokugo.my.id/ja/games/">
+<link rel="alternate" hreflang="x-default" href="https://tokugo.my.id/en/games/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="TokuGo">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://tokugo.my.id/vi/games/">
+<meta property="og:title" content="Trò chơi tiếng Nhật: đoán từ mỗi ngày, mưa từ vựng, shiritori, ghép kanji">
+<meta property="og:description" content="Bốn trò chơi tiếng Nhật trong ứng dụng TokuGo: đoán từ của ngày, bắt những từ đang rơi, chơi shiritori với chú cáo và ghép kanji từ các bộ phận. Trò chơi dùng từ và kanji bạn đã học, mỗi trò có bảng điểm riêng.">
+<meta property="og:image" content="https://tokugo.my.id/aset/sampul-vi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="theme-color" content="#B0462E">
+<link rel="icon" type="image/png" sizes="32x32" href="../../aset/ikon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../aset/ikon-192.png">
+<link rel="apple-touch-icon" href="../../aset/ikon-192.png">
+<link rel="preload" href="../../aset/font/sourcesans3-latin.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../../aset/situs.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://tokugo.my.id/vi/games/",
+      "url": "https://tokugo.my.id/vi/games/",
+      "name": "Trò chơi tiếng Nhật: đoán từ mỗi ngày, mưa từ vựng, shiritori, ghép kanji",
+      "description": "Bốn trò chơi tiếng Nhật trong ứng dụng TokuGo: đoán từ của ngày, bắt những từ đang rơi, chơi shiritori với chú cáo và ghép kanji từ các bộ phận. Trò chơi dùng từ và kanji bạn đã học, mỗi trò có bảng điểm riêng.",
+      "inLanguage": "vi",
+      "isPartOf": {
+        "@id": "https://tokugo.my.id/#situs"
+      },
+      "about": {
+        "@id": "https://tokugo.my.id/#aplikasi"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TokuGo",
+          "item": "https://tokugo.my.id/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Trò chơi",
+          "item": "https://tokugo.my.id/vi/games/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+
+<body>
+<a class="lompat" href="#isi">Chuyển đến nội dung</a>
+<header class="kepala">
+  <div class="wadah">
+    <a class="merek" href="../" aria-label="TokuGo">
+      <img src="../../aset/ikon-96.png" width="32" height="32" alt="">
+      TokuGo
+    </a>
+    <nav class="navigasi" aria-label="Tính năng">
+      <ul class="menu-besar">
+          <li><a href="../vocabulary/">Từ vựng</a></li>
+          <li><a href="../kanji/">Kanji</a></li>
+          <li><a href="../grammar/">Ngữ pháp</a></li>
+          <li><a href="../exam-practice/">Luyện thi</a></li>
+          <li><a href="../life-in-japan/">Cuộc sống ở Nhật</a></li>
+          <li><a href="../games/" aria-current="page">Trò chơi</a></li>
+          <li><a href="../faq/">Hỏi đáp</a></li>
+      </ul>
+      <details class="menu-kecil">
+        <summary aria-label="Menu"><span class="garis-tiga" aria-hidden="true"></span>Menu</summary>
+        <ul>
+          <li><a href="../vocabulary/">Từ vựng</a></li>
+          <li><a href="../kanji/">Kanji</a></li>
+          <li><a href="../grammar/">Ngữ pháp</a></li>
+          <li><a href="../exam-practice/">Luyện thi</a></li>
+          <li><a href="../hiragana-katakana/">Hiragana &amp; katakana</a></li>
+          <li><a href="../life-in-japan/">Cuộc sống ở Nhật</a></li>
+          <li><a href="../listen-speak-write/">Nghe · nói · viết</a></li>
+          <li><a href="../games/" aria-current="page">Trò chơi</a></li>
+          <li><a href="../toku-sensei/">Toku-sensei</a></li>
+          <li><a href="../faq/">Hỏi đáp</a></li>
+        </ul>
+      </details>
+      <details class="bahasa">
+        <summary aria-label="Chọn ngôn ngữ"><span class="bendera" aria-hidden="true">🇻🇳</span><span class="kode">VI</span></summary>
+        <ul>
+          <li><a href="../../id/" lang="id" hreflang="id" data-bahasa="id"><span class="bendera" aria-hidden="true">🇮🇩</span>Bahasa Indonesia</a></li>
+          <li><a href="../../" lang="en" hreflang="en" data-bahasa="en"><span class="bendera" aria-hidden="true">🇬🇧</span>English</a></li>
+          <li><a href="../../vi/" lang="vi" hreflang="vi" data-bahasa="vi" aria-current="true"><span class="bendera" aria-hidden="true">🇻🇳</span>Tiếng Việt</a></li>
+          <li><a href="../../ne/" lang="ne" hreflang="ne" data-bahasa="ne"><span class="bendera" aria-hidden="true">🇳🇵</span>नेपाली</a></li>
+          <li><a href="../../my/" lang="my" hreflang="my" data-bahasa="my"><span class="bendera" aria-hidden="true">🇲🇲</span>မြန်မာဘာသာ</a></li>
+          <li><a href="../../fil/" lang="fil" hreflang="tl" data-bahasa="fil"><span class="bendera" aria-hidden="true">🇵🇭</span>Filipino</a></li>
+          <li><a href="../../th/" lang="th" hreflang="th" data-bahasa="th"><span class="bendera" aria-hidden="true">🇹🇭</span>ไทย</a></li>
+          <li><a href="../../km/" lang="km" hreflang="km" data-bahasa="km"><span class="bendera" aria-hidden="true">🇰🇭</span>ខ្មែរ</a></li>
+          <li><a href="../../mn/" lang="mn" hreflang="mn" data-bahasa="mn"><span class="bendera" aria-hidden="true">🇲🇳</span>Монгол</a></li>
+          <li><a href="../../si/" lang="si" hreflang="si" data-bahasa="si"><span class="bendera" aria-hidden="true">🇱🇰</span>සිංහල</a></li>
+          <li><a href="../../bn/" lang="bn" hreflang="bn" data-bahasa="bn"><span class="bendera" aria-hidden="true">🇧🇩</span>বাংলা</a></li>
+          <li><a href="../../hi/" lang="hi" hreflang="hi" data-bahasa="hi"><span class="bendera" aria-hidden="true">🇮🇳</span>हिन्दी</a></li>
+          <li><a href="../../zh/" lang="zh-CN" hreflang="zh-CN" data-bahasa="zh"><span class="bendera" aria-hidden="true">🇨🇳</span>简体中文</a></li>
+          <li><a href="../../zh-tw/" lang="zh-TW" hreflang="zh-TW" data-bahasa="zh-tw"><span class="bendera" aria-hidden="true">🇹🇼</span>繁體中文（台灣）</a></li>
+          <li><a href="../../zh-hk/" lang="zh-HK" hreflang="zh-HK" data-bahasa="zh-hk"><span class="bendera" aria-hidden="true">🇭🇰</span>繁體中文（香港）</a></li>
+          <li><a href="../../ko/" lang="ko" hreflang="ko" data-bahasa="ko"><span class="bendera" aria-hidden="true">🇰🇷</span>한국어</a></li>
+          <li><a href="../../ja/" lang="ja" hreflang="ja" data-bahasa="ja"><span class="bendera" aria-hidden="true">🇯🇵</span>日本語</a></li>
+        </ul>
+      </details>
+    </nav>
+  </div>
+</header>
+<script>
+/* Menu lebar yang tidak muat (bahasa berlabel panjang) diganti menu ringkas, di lebar layar berapa pun. */
+(function () {
+  var akar = document.documentElement, nav = document.querySelector('.navigasi');
+  function ukur() {
+    akar.classList.remove('menu-ringkas');
+    if (nav.scrollWidth > nav.clientWidth + 1) akar.classList.add('menu-ringkas');
+  }
+  ukur();
+  window.addEventListener('resize', ukur);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(ukur);
+})();
+</script>
+
+<div class="malam pembuka-latar">
+  <div class="wadah">
+    <div class="pembuka pembuka-sub">
+      <div class="teks">
+        <nav class="remah" aria-label="Tính năng">
+          <a href="../">Trang chủ</a><span aria-hidden="true">&rsaquo;</span><span>Trò chơi</span>
+        </nav>
+        <h1>Học tiếng Nhật <b>trong lúc chơi</b></h1>
+        <div class="garis-koral"></div>
+        <p class="pengantar">Bốn trò chơi trên trang chủ, cho giờ nghỉ vẫn có ích. Chúng dùng kana, từ và kanji bạn đang học, và bạn có thể chơi bao nhiêu tùy thích.</p>
+        <div class="aksi">
+          <a class="lencana-play" href="https://play.google.com/store/apps/details?id=com.tokugo.app" rel="noopener"><img src="../../aset/lencana/vi.png" width="564" height="168" alt="Tải về trên Google Play"></a>
+        </div>
+        <p class="catatan">Miễn phí để bắt đầu &middot; Không cần tài khoản &middot; 17 ngôn ngữ giao diện &middot; Android 7.0 trở lên</p>
+      </div>
+      <div class="panggung panggung-sub"><figure class="layar hp"><div class="bingkai"><img src="../../aset/layar/vi/game-hujan.webp" width="720" height="1600" fetchpriority="high" alt="Mưa từ: Chạm vào từ có nghĩa khớp trước khi nó chạm đất. Ba mạng, càng lúc càng nhanh."></div></figure></div>
+    </div>
+  </div>
+</div>
+
+<main id="isi">
+  <section class="bagian artikel">
+    <div class="wadah">
+      <div class="artikel-isi"><h2>Đoán từ mỗi ngày</h2><p>Đoán một từ tiếng Nhật viết bằng 4 chữ hiragana, trong 6 lượt. Mọi người cùng một từ, và có từ mới mỗi ngày lúc 00:00 giờ Jakarta.</p><ul class="butir"><li><b>Đúng vị trí.</b> Từ có chữ này, ở đúng chỗ.</li><li><b>Có, chỗ khác.</b> Hãy đổi chỗ chữ này.</li><li><b>Không có.</b> Đừng dùng lại.</li></ul></div>
+      <div class="artikel-layar geser"><figure class="layar"><div class="bingkai"><img src="../../aset/layar/vi/game-tebak.webp" width="720" height="1600" loading="lazy" decoding="async" alt="Đoán từ mỗi ngày: Mỗi ngày một từ, giống nhau cho mọi người. Đoán cách đọc trong sáu lần."></div></figure></div>
+    </div>
+  </section>
+  <section class="bagian artikel balik">
+    <div class="wadah">
+      <div class="artikel-isi"><h2>Mưa từ</h2><p>Các từ tiếng Nhật rơi xuống ba làn; nghĩa của từ cần tìm ở thẻ bên dưới. Chạm vào từ đúng trước khi nó chạm đất.</p><p>Đúng = 10 điểm × combo (×2 từ 5 lần liên tiếp, ×3 từ 10, ×4 từ 20). Chạm sai hoặc để lỡ từ = mất một mạng và combo về 0. Bạn có ba mạng.</p><p>Cứ 10 câu đúng, từ rơi nhanh hơn. Chế độ Kana: chạm vào kana của romaji. Chế độ Kanji: chạm vào kanji có nghĩa đó. Tất cả lấy từ kana, từ và kanji bạn đã thuộc (ít nhất 8); mục bị bỏ lỡ sẽ ra trước ở lượt sau.</p></div>
+      <div class="artikel-layar geser"><figure class="layar"><div class="bingkai"><img src="../../aset/layar/vi/game-hujan-gelap.webp" width="720" height="1600" loading="lazy" decoding="async" alt="Mưa từ"></div></figure></div>
+    </div>
+  </section>
+  <section class="bagian artikel">
+    <div class="wadah">
+      <div class="artikel-isi"><h2>Shiritori</h2><p>Lần lượt nối từ với Kitsune: mỗi từ phải bắt đầu bằng chữ cuối của từ trước (とけい → いえ → えき). Chữ nhỏ đọc như chữ lớn (しゃ → や), còn ー lấy nguyên âm của chữ trước (コーヒー → い).</p><p>Chọn từ kết thúc bằng ん là thua ngay. Từ đã dùng trong chuỗi này không được dùng lại. Sai hoặc hết giờ thì mất một trong 2 mạng; chuỗi vẫn giữ nguyên.</p><p>Mỗi từ = 10 điểm + số giây còn lại. Nếu Kitsune không tìm được từ, bạn thắng và được thêm 50 điểm.</p><p>Dễ: 4 thẻ, 12 giây. Vừa: 4 thẻ, 8 giây. Khó: tự gõ, 20 giây; ゛゜ cũng tạo chữ nhỏ (つ → っ, や → ゃ), và ー nằm ở hàng わ. Gợi ý (2 lần mỗi ván) làm mờ một thẻ sai.</p></div>
+      <div class="artikel-layar geser"><figure class="layar"><div class="bingkai"><img src="../../aset/layar/vi/game-shiritori.webp" width="720" height="1600" loading="lazy" decoding="async" alt="Shiritori: Nối từ với máy tính."></div></figure></div>
+    </div>
+  </section>
+  <section class="bagian artikel balik">
+    <div class="wadah">
+      <div class="artikel-isi"><h2>Ghép kanji</h2><p>Mỗi chữ Hán hiện nghĩa và cách đọc. Chạm vào các phần tạo nên chữ (亻 + 木 = 休); mỗi phần một ô. Khi các phần khớp, chúng ghép lại và một dòng giúp nhớ hiện ra. Điền đủ ô nhưng sai tính là một lỗi và các ô được xóa trống.</p><p>Mỗi màn có 8 chữ Hán theo thứ tự của tab Kanji. 3 sao = không sai và không dùng gợi ý; 2 sao = tối đa 2 lỗi và 1 gợi ý; 1 sao = hoàn thành. Gợi ý (3 mỗi màn) điền sẵn một phần.</p><p>Màn sẽ mở khi bạn đã học hết chữ Hán của màn đó ở tab Kanji. Chữ bạn làm sai sẽ ra trước ở lần sau. Lịch ôn chữ Hán của bạn không thay đổi.</p></div>
+      <div class="artikel-layar geser"><figure class="layar"><div class="bingkai"><img src="../../aset/layar/vi/game-gabung.webp" width="720" height="1600" loading="lazy" decoding="async" alt="Ghép kanji: Ghép kanji từ các bộ phận, từng màn một."></div></figure></div>
+    </div>
+  </section>
+  <section class="bagian artikel">
+    <div class="wadah">
+      <div class="artikel-isi"><h2>Điểm, kỷ lục và bảng điểm cho từng trò</h2><p>Khác với trắc nghiệm nhỏ, trò chơi có điểm, kỷ lục và bảng điểm riêng cho từng trò. Chơi bao nhiêu lần tùy thích; Đoán từ mỗi ngày là một từ mỗi ngày. Trò chơi cho tối đa 100 XP mỗi ngày, và giai đoạn cùng lịch ôn của từ không thay đổi.</p><p>Cả bốn trò chơi đều miễn phí. Trong Ghép kanji, các màn N5 mở cho mọi người, còn các màn N4 đến N1 thuộc Premium.</p></div>
+      <div class="artikel-layar geser"><figure class="layar"><div class="bingkai"><img src="../../aset/layar/vi/papan.webp" width="720" height="1600" loading="lazy" decoding="async" alt="Bảng xếp hạng: XP, từ vựng và kanji, mỗi loại một bảng riêng"></div></figure></div>
+    </div>
+  </section>
+
+  <section class="bagian" id="terkait">
+    <div class="wadah">
+      <h2>Related features</h2>
+      <div class="terkait">
+        <a class="kartu kartu-tautan" href="../vocabulary/"><b>Từ vựng</b><span>38.085 từ tiếng Nhật từ N5 đến N1, gom thành 95 chủ đề để bạn học trước những gì mình cần. Mỗi từ có cách đọc, romaji, nghĩa và các kanji thành phần;…</span></a>
+        <a class="kartu kartu-tautan" href="../kanji/"><b>Kanji</b><span>Kanji của mỗi cấp độ được chia thành các bộ khoảng 25 chữ, sắp xếp theo cách học sinh Nhật học. Mỗi chữ có nghĩa, cách đọc kèm romaji, sơ đồ thứ tự…</span></a>
+        <a class="kartu kartu-tautan" href="../life-in-japan/"><b>Cuộc sống ở Nhật</b><span>Những bài đọc ngắn, nhẹ nhàng về ngôn ngữ, văn hóa và đời sống hằng ngày, viết cho người sắp sống hoặc làm việc ở Nhật. Mỗi bài dạy phần tiếng Nhật…</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="malam">
+  <div class="wadah">
+    <div class="penutup">
+      <h2>Sang Nhật làm việc, hay đang chuẩn bị <b>thi JLPT</b>?</h2>
+      <p>Cả hai đều quy về cùng một điều: vốn từ vựng nhớ thật lâu, và việc luyện tập giống như đề thi thật.</p>
+      <div class="aksi">
+        <a class="lencana-play" href="https://play.google.com/store/apps/details?id=com.tokugo.app" rel="noopener"><img src="../../aset/lencana/vi.png" width="564" height="168" alt="Tải về trên Google Play"></a>
+      </div>
+      <p class="catatan">Miễn phí để bắt đầu, không cần tài khoản.</p>
+    </div>
+    <div class="kaki-kolom">
+      <div>
+        <h3>Tính năng</h3>
+        <ul>
+          <li><a href="../vocabulary/">Từ vựng</a></li>
+          <li><a href="../kanji/">Kanji</a></li>
+          <li><a href="../grammar/">Ngữ pháp</a></li>
+          <li><a href="../exam-practice/">Luyện thi</a></li>
+          <li><a href="../hiragana-katakana/">Hiragana &amp; katakana</a></li>
+          <li><a href="../life-in-japan/">Cuộc sống ở Nhật</a></li>
+          <li><a href="../listen-speak-write/">Nghe · nói · viết</a></li>
+          <li><a href="../games/">Trò chơi</a></li>
+          <li><a href="../toku-sensei/">Toku-sensei</a></li>
+          <li><a href="../faq/">Hỏi đáp</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ngôn ngữ</h3>
+        <ul class="kaki-bahasa">
+          <li><a href="../../id/" lang="id" hreflang="id" data-bahasa="id">Bahasa Indonesia</a></li>
+          <li><a href="../../" lang="en" hreflang="en" data-bahasa="en">English</a></li>
+          <li><a href="../../vi/" lang="vi" hreflang="vi" data-bahasa="vi">Tiếng Việt</a></li>
+          <li><a href="../../ne/" lang="ne" hreflang="ne" data-bahasa="ne">नेपाली</a></li>
+          <li><a href="../../my/" lang="my" hreflang="my" data-bahasa="my">မြန်မာဘာသာ</a></li>
+          <li><a href="../../fil/" lang="fil" hreflang="tl" data-bahasa="fil">Filipino</a></li>
+          <li><a href="../../th/" lang="th" hreflang="th" data-bahasa="th">ไทย</a></li>
+          <li><a href="../../km/" lang="km" hreflang="km" data-bahasa="km">ខ្មែរ</a></li>
+          <li><a href="../../mn/" lang="mn" hreflang="mn" data-bahasa="mn">Монгол</a></li>
+          <li><a href="../../si/" lang="si" hreflang="si" data-bahasa="si">සිංහල</a></li>
+          <li><a href="../../bn/" lang="bn" hreflang="bn" data-bahasa="bn">বাংলা</a></li>
+          <li><a href="../../hi/" lang="hi" hreflang="hi" data-bahasa="hi">हिन्दी</a></li>
+          <li><a href="../../zh/" lang="zh-CN" hreflang="zh-CN" data-bahasa="zh">简体中文</a></li>
+          <li><a href="../../zh-tw/" lang="zh-TW" hreflang="zh-TW" data-bahasa="zh-tw">繁體中文（台灣）</a></li>
+          <li><a href="../../zh-hk/" lang="zh-HK" hreflang="zh-HK" data-bahasa="zh-hk">繁體中文（香港）</a></li>
+          <li><a href="../../ko/" lang="ko" hreflang="ko" data-bahasa="ko">한국어</a></li>
+          <li><a href="../../ja/" lang="ja" hreflang="ja" data-bahasa="ja">日本語</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Khác</h3>
+        <ul>
+          <li><a href="../../privacy/?lang=en">Chính sách quyền riêng tư</a></li>
+          <li><a href="../../terms/?lang=en">Điều khoản dịch vụ</a></li>
+          <li><a href="../../hapus-akun/?lang=en">Xóa tài khoản</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.tokugo.app" rel="noopener">Google Play</a></li>
+          <li><a href="mailto:amdigracrative@gmail.com">Liên hệ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kaki">
+      <span>&copy; 2027 TokuGo</span>
+      <span class="sumber">Từ vựng và kanji: JMdict/KANJIDIC &copy; EDRDG (CC BY-SA 4.0). Thứ tự nét viết: KanjiVG (CC BY-SA 3.0). Hình bộ thủ: Kanji alive (CC BY 4.0). Google Play và biểu trưng Google Play là các nhãn hiệu của Google LLC. TokuGo là ứng dụng độc lập, không liên kết với và không được bảo trợ bởi Japan Foundation hay Japan Educational Exchanges and Services (JEES), các đơn vị tổ chức JFT-Basic và JLPT.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Halaman akar tidak lagi mengantar ke bahasa HP (17 Nov 2026), jadi pilihan bahasa tidak perlu diingat.
+  var pemilih = document.querySelector('.bahasa');
+  var menu = document.querySelector('.menu-kecil');
+  // Daftar bahasa dan menu menutup sendiri saat mengetuk di luarnya atau menekan Esc.
+  document.addEventListener('click', function (e) {
+    if (pemilih.open && !pemilih.contains(e.target)) pemilih.open = false;
+    if (menu && menu.open && !menu.contains(e.target)) menu.open = false;
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { pemilih.open = false; if (menu) menu.open = false; }
+  });
+  // Windows tidak punya gambar bendera di font emojinya dan menampilkan dua huruf kode
+  // negara. Kalau begitu benderanya disembunyikan; kode bahasa di sebelahnya sudah cukup.
+  try {
+    var k = document.createElement('canvas');
+    k.width = k.height = 24;
+    var c = k.getContext('2d');
+    c.font = '18px sans-serif';
+    c.textBaseline = 'top';
+    c.fillText('🇮🇩', 0, 2);
+    var d = c.getImageData(0, 0, 24, 24).data, berwarna = false;
+    for (var i = 0; i < d.length; i += 4) {
+      if (d[i + 3] > 40 && (Math.abs(d[i] - d[i + 1]) > 40 || Math.abs(d[i] - d[i + 2]) > 40)) { berwarna = true; break; }
+    }
+    if (!berwarna) document.documentElement.className += ' tanpa-bendera';
+  } catch (x) {}
+})();
+</script>
+</body>
+</html>
